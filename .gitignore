@@ -10,3 +10,15 @@ build
 *.cyclonedx.*
 *.spdx.*
 ort-out/
+*ort-out*/
+
+.syft/
+.ort/
+
+.idea/
+*.iml
+.vscode/
+
+*spdx*
+*cdx*
+
