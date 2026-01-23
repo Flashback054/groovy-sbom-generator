@@ -1,0 +1,1041 @@
+{
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "spdxVersion": "SPDX-2.2",
+  "creationInfo": {
+    "created": "2026-01-22T09:30:46Z",
+    "creators": [
+      "Tool: ort-76.0.0"
+    ],
+    "licenseListVersion": "3.27"
+  },
+  "name": "Unnamed document",
+  "dataLicense": "CC0-1.0",
+  "documentNamespace": "spdx://e912e95a-07b0-423e-bdac-10f90fe05a38",
+  "documentDescribes": [
+    "SPDXRef-Project-Gradle-groovy-sbom"
+  ],
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-Project-Gradle-groovy-sbom",
+      "copyrightText": "NONE",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "homepage": "NONE",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NONE",
+      "name": "groovy-sbom"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Maven-commons-io-commons-io-2.16.1",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "377d592e740dc77124e0901291dbfaa6810a200e"
+        }
+      ],
+      "copyrightText": "NONE",
+      "description": "The Apache Commons IO library contains utility classes, stream implementations, file filters,\nfile comparators, endian transformation classes, and much more.",
+      "downloadLocation": "https://repo.maven.apache.org/maven2/commons-io/commons-io/2.16.1/commons-io-2.16.1.jar",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE_MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:maven/commons-io/commons-io@2.16.1"
+        }
+      ],
+      "filesAnalyzed": false,
+      "homepage": "https://commons.apache.org/proper/commons-io/",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "Apache-2.0",
+      "name": "commons-io",
+      "originator": "Person: Henri Yandell, Nicola Ken Barozzi, Jeremias Maerki, Martin Cooper, Jukka Zitting, Stephen Colebourne, Scott Sanders, Rob Oxspring, Niall Pemberton, Jochen Wiedmann, The Apache Software Foundation, dIon Gillard, Kristian Rosenvold, Matthew Hawthorne",
+      "supplier": "Person: Henri Yandell, Nicola Ken Barozzi, Jeremias Maerki, Martin Cooper, Jukka Zitting, Stephen Colebourne, Scott Sanders, Rob Oxspring, Niall Pemberton, Jochen Wiedmann, The Apache Software Foundation, dIon Gillard, Kristian Rosenvold, Matthew Hawthorne",
+      "versionInfo": "2.16.1"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Maven-commons-io-commons-io-2.16.1-vcs",
+      "copyrightText": "NONE",
+      "description": "The Apache Commons IO library contains utility classes, stream implementations, file filters,\nfile comparators, endian transformation classes, and much more.",
+      "downloadLocation": "git+https://gitbox.apache.org/repos/asf/commons-io.git",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE_MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:maven/commons-io/commons-io@2.16.1"
+        }
+      ],
+      "filesAnalyzed": false,
+      "homepage": "https://commons.apache.org/proper/commons-io/",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "Apache-2.0",
+      "name": "commons-io",
+      "originator": "Person: Henri Yandell, Nicola Ken Barozzi, Jeremias Maerki, Martin Cooper, Jukka Zitting, Stephen Colebourne, Scott Sanders, Rob Oxspring, Niall Pemberton, Jochen Wiedmann, The Apache Software Foundation, dIon Gillard, Kristian Rosenvold, Matthew Hawthorne",
+      "supplier": "Person: Henri Yandell, Nicola Ken Barozzi, Jeremias Maerki, Martin Cooper, Jukka Zitting, Stephen Colebourne, Scott Sanders, Rob Oxspring, Niall Pemberton, Jochen Wiedmann, The Apache Software Foundation, dIon Gillard, Kristian Rosenvold, Matthew Hawthorne",
+      "versionInfo": "2.16.1"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Maven-commons-io-commons-io-2.16.1-source-artifact",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "e0dbaef3c79b647e9c510b40a8366b6765cff249"
+        }
+      ],
+      "copyrightText": "NONE",
+      "description": "The Apache Commons IO library contains utility classes, stream implementations, file filters,\nfile comparators, endian transformation classes, and much more.",
+      "downloadLocation": "https://repo.maven.apache.org/maven2/commons-io/commons-io/2.16.1/commons-io-2.16.1-sources.jar",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE_MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:maven/commons-io/commons-io@2.16.1"
+        }
+      ],
+      "filesAnalyzed": false,
+      "homepage": "https://commons.apache.org/proper/commons-io/",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "Apache-2.0",
+      "name": "commons-io",
+      "originator": "Person: Henri Yandell, Nicola Ken Barozzi, Jeremias Maerki, Martin Cooper, Jukka Zitting, Stephen Colebourne, Scott Sanders, Rob Oxspring, Niall Pemberton, Jochen Wiedmann, The Apache Software Foundation, dIon Gillard, Kristian Rosenvold, Matthew Hawthorne",
+      "supplier": "Person: Henri Yandell, Nicola Ken Barozzi, Jeremias Maerki, Martin Cooper, Jukka Zitting, Stephen Colebourne, Scott Sanders, Rob Oxspring, Niall Pemberton, Jochen Wiedmann, The Apache Software Foundation, dIon Gillard, Kristian Rosenvold, Matthew Hawthorne",
+      "versionInfo": "2.16.1"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Maven-org.apache.groovy-groovy-4.0.24",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "1ebfbe13ba203625f53bab37a895954b2c160508"
+        }
+      ],
+      "copyrightText": "NONE",
+      "description": "Groovy: A powerful multi-faceted language for the JVM",
+      "downloadLocation": "https://repo.maven.apache.org/maven2/org/apache/groovy/groovy/4.0.24/groovy-4.0.24.jar",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE_MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:maven/org.apache.groovy/groovy@4.0.24"
+        }
+      ],
+      "filesAnalyzed": false,
+      "homepage": "https://groovy-lang.org",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "Apache-2.0",
+      "name": "groovy",
+      "originator": "Person: Andre Steingress, Roshan Dawrani, Apache Software Foundation, Remko Popma, Leadingcare, javanicus, Guillaume Alleon, Karakun AG, The Wilson Partnership, Pilho Kim, Chris Poirier, CTSR.de, Jason Dillon, Kasper Nielsen, Dacelo WebDevelopment, Tim Yates, Thomson Reuters, Danno Ferrin, Hamlet D'Arcy, Google, James Williams, Andres Almiray, Graeme Rocher, IFCX.org, Zohar Melamed, Core Developers Network, OCI, Australia, Pascal Schumacher, Sam Pullara, ThoughtWorks, Dovetailed Technologies, LLC, Three, Daniel Sun, John Stump, Travis Kay, Marc Guillemot, The Werken Company, Peter Niederwieser, Cedric Champeau, Concertant LLP & It'z Interactive Ltd, Jochen Theodorou, Alex Tkachman",
+      "supplier": "Person: Andre Steingress, Roshan Dawrani, Apache Software Foundation, Remko Popma, Leadingcare, javanicus, Guillaume Alleon, Karakun AG, The Wilson Partnership, Pilho Kim, Chris Poirier, CTSR.de, Jason Dillon, Kasper Nielsen, Dacelo WebDevelopment, Tim Yates, Thomson Reuters, Danno Ferrin, Hamlet D'Arcy, Google, James Williams, Andres Almiray, Graeme Rocher, IFCX.org, Zohar Melamed, Core Developers Network, OCI, Australia, Pascal Schumacher, Sam Pullara, ThoughtWorks, Dovetailed Technologies, LLC, Three, Daniel Sun, John Stump, Travis Kay, Marc Guillemot, The Werken Company, Peter Niederwieser, Cedric Champeau, Concertant LLP & It'z Interactive Ltd, Jochen Theodorou, Alex Tkachman",
+      "versionInfo": "4.0.24"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Maven-org.apache.groovy-groovy-4.0.24-vcs",
+      "copyrightText": "NONE",
+      "description": "Groovy: A powerful multi-faceted language for the JVM",
+      "downloadLocation": "git+https://github.com/apache/groovy.git",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE_MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:maven/org.apache.groovy/groovy@4.0.24"
+        }
+      ],
+      "filesAnalyzed": false,
+      "homepage": "https://groovy-lang.org",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "Apache-2.0",
+      "name": "groovy",
+      "originator": "Person: Andre Steingress, Roshan Dawrani, Apache Software Foundation, Remko Popma, Leadingcare, javanicus, Guillaume Alleon, Karakun AG, The Wilson Partnership, Pilho Kim, Chris Poirier, CTSR.de, Jason Dillon, Kasper Nielsen, Dacelo WebDevelopment, Tim Yates, Thomson Reuters, Danno Ferrin, Hamlet D'Arcy, Google, James Williams, Andres Almiray, Graeme Rocher, IFCX.org, Zohar Melamed, Core Developers Network, OCI, Australia, Pascal Schumacher, Sam Pullara, ThoughtWorks, Dovetailed Technologies, LLC, Three, Daniel Sun, John Stump, Travis Kay, Marc Guillemot, The Werken Company, Peter Niederwieser, Cedric Champeau, Concertant LLP & It'z Interactive Ltd, Jochen Theodorou, Alex Tkachman",
+      "supplier": "Person: Andre Steingress, Roshan Dawrani, Apache Software Foundation, Remko Popma, Leadingcare, javanicus, Guillaume Alleon, Karakun AG, The Wilson Partnership, Pilho Kim, Chris Poirier, CTSR.de, Jason Dillon, Kasper Nielsen, Dacelo WebDevelopment, Tim Yates, Thomson Reuters, Danno Ferrin, Hamlet D'Arcy, Google, James Williams, Andres Almiray, Graeme Rocher, IFCX.org, Zohar Melamed, Core Developers Network, OCI, Australia, Pascal Schumacher, Sam Pullara, ThoughtWorks, Dovetailed Technologies, LLC, Three, Daniel Sun, John Stump, Travis Kay, Marc Guillemot, The Werken Company, Peter Niederwieser, Cedric Champeau, Concertant LLP & It'z Interactive Ltd, Jochen Theodorou, Alex Tkachman",
+      "versionInfo": "4.0.24"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Maven-org.apache.groovy-groovy-4.0.24-source-artifact",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "5faa7542e1f0f87dbca96e358e7f2f8348821da0"
+        }
+      ],
+      "copyrightText": "NONE",
+      "description": "Groovy: A powerful multi-faceted language for the JVM",
+      "downloadLocation": "https://repo.maven.apache.org/maven2/org/apache/groovy/groovy/4.0.24/groovy-4.0.24-sources.jar",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE_MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:maven/org.apache.groovy/groovy@4.0.24"
+        }
+      ],
+      "filesAnalyzed": false,
+      "homepage": "https://groovy-lang.org",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "Apache-2.0",
+      "name": "groovy",
+      "originator": "Person: Andre Steingress, Roshan Dawrani, Apache Software Foundation, Remko Popma, Leadingcare, javanicus, Guillaume Alleon, Karakun AG, The Wilson Partnership, Pilho Kim, Chris Poirier, CTSR.de, Jason Dillon, Kasper Nielsen, Dacelo WebDevelopment, Tim Yates, Thomson Reuters, Danno Ferrin, Hamlet D'Arcy, Google, James Williams, Andres Almiray, Graeme Rocher, IFCX.org, Zohar Melamed, Core Developers Network, OCI, Australia, Pascal Schumacher, Sam Pullara, ThoughtWorks, Dovetailed Technologies, LLC, Three, Daniel Sun, John Stump, Travis Kay, Marc Guillemot, The Werken Company, Peter Niederwieser, Cedric Champeau, Concertant LLP & It'z Interactive Ltd, Jochen Theodorou, Alex Tkachman",
+      "supplier": "Person: Andre Steingress, Roshan Dawrani, Apache Software Foundation, Remko Popma, Leadingcare, javanicus, Guillaume Alleon, Karakun AG, The Wilson Partnership, Pilho Kim, Chris Poirier, CTSR.de, Jason Dillon, Kasper Nielsen, Dacelo WebDevelopment, Tim Yates, Thomson Reuters, Danno Ferrin, Hamlet D'Arcy, Google, James Williams, Andres Almiray, Graeme Rocher, IFCX.org, Zohar Melamed, Core Developers Network, OCI, Australia, Pascal Schumacher, Sam Pullara, ThoughtWorks, Dovetailed Technologies, LLC, Three, Daniel Sun, John Stump, Travis Kay, Marc Guillemot, The Werken Company, Peter Niederwieser, Cedric Champeau, Concertant LLP & It'z Interactive Ltd, Jochen Theodorou, Alex Tkachman",
+      "versionInfo": "4.0.24"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Maven-org.apache.groovy-groovy-json-4.0.24",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "a735e5b44d96e17d1c370625a493e6a8a7e11be8"
+        }
+      ],
+      "copyrightText": "NONE",
+      "description": "Groovy: A powerful multi-faceted language for the JVM",
+      "downloadLocation": "https://repo.maven.apache.org/maven2/org/apache/groovy/groovy-json/4.0.24/groovy-json-4.0.24.jar",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE_MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:maven/org.apache.groovy/groovy-json@4.0.24"
+        }
+      ],
+      "filesAnalyzed": false,
+      "homepage": "https://groovy-lang.org",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "Apache-2.0",
+      "name": "groovy-json",
+      "originator": "Person: Andre Steingress, Roshan Dawrani, Apache Software Foundation, Remko Popma, Leadingcare, javanicus, Guillaume Alleon, Karakun AG, The Wilson Partnership, Pilho Kim, Chris Poirier, CTSR.de, Jason Dillon, Kasper Nielsen, Dacelo WebDevelopment, Tim Yates, Thomson Reuters, Danno Ferrin, Hamlet D'Arcy, Google, James Williams, Andres Almiray, Graeme Rocher, IFCX.org, Zohar Melamed, Core Developers Network, OCI, Australia, Pascal Schumacher, Sam Pullara, ThoughtWorks, Dovetailed Technologies, LLC, Three, Daniel Sun, John Stump, Travis Kay, Marc Guillemot, The Werken Company, Peter Niederwieser, Cedric Champeau, Concertant LLP & It'z Interactive Ltd, Jochen Theodorou, Alex Tkachman",
+      "supplier": "Person: Andre Steingress, Roshan Dawrani, Apache Software Foundation, Remko Popma, Leadingcare, javanicus, Guillaume Alleon, Karakun AG, The Wilson Partnership, Pilho Kim, Chris Poirier, CTSR.de, Jason Dillon, Kasper Nielsen, Dacelo WebDevelopment, Tim Yates, Thomson Reuters, Danno Ferrin, Hamlet D'Arcy, Google, James Williams, Andres Almiray, Graeme Rocher, IFCX.org, Zohar Melamed, Core Developers Network, OCI, Australia, Pascal Schumacher, Sam Pullara, ThoughtWorks, Dovetailed Technologies, LLC, Three, Daniel Sun, John Stump, Travis Kay, Marc Guillemot, The Werken Company, Peter Niederwieser, Cedric Champeau, Concertant LLP & It'z Interactive Ltd, Jochen Theodorou, Alex Tkachman",
+      "versionInfo": "4.0.24"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Maven-org.apache.groovy-groovy-json-4.0.24-vcs",
+      "copyrightText": "NONE",
+      "description": "Groovy: A powerful multi-faceted language for the JVM",
+      "downloadLocation": "git+https://github.com/apache/groovy.git",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE_MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:maven/org.apache.groovy/groovy-json@4.0.24"
+        }
+      ],
+      "filesAnalyzed": false,
+      "homepage": "https://groovy-lang.org",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "Apache-2.0",
+      "name": "groovy-json",
+      "originator": "Person: Andre Steingress, Roshan Dawrani, Apache Software Foundation, Remko Popma, Leadingcare, javanicus, Guillaume Alleon, Karakun AG, The Wilson Partnership, Pilho Kim, Chris Poirier, CTSR.de, Jason Dillon, Kasper Nielsen, Dacelo WebDevelopment, Tim Yates, Thomson Reuters, Danno Ferrin, Hamlet D'Arcy, Google, James Williams, Andres Almiray, Graeme Rocher, IFCX.org, Zohar Melamed, Core Developers Network, OCI, Australia, Pascal Schumacher, Sam Pullara, ThoughtWorks, Dovetailed Technologies, LLC, Three, Daniel Sun, John Stump, Travis Kay, Marc Guillemot, The Werken Company, Peter Niederwieser, Cedric Champeau, Concertant LLP & It'z Interactive Ltd, Jochen Theodorou, Alex Tkachman",
+      "supplier": "Person: Andre Steingress, Roshan Dawrani, Apache Software Foundation, Remko Popma, Leadingcare, javanicus, Guillaume Alleon, Karakun AG, The Wilson Partnership, Pilho Kim, Chris Poirier, CTSR.de, Jason Dillon, Kasper Nielsen, Dacelo WebDevelopment, Tim Yates, Thomson Reuters, Danno Ferrin, Hamlet D'Arcy, Google, James Williams, Andres Almiray, Graeme Rocher, IFCX.org, Zohar Melamed, Core Developers Network, OCI, Australia, Pascal Schumacher, Sam Pullara, ThoughtWorks, Dovetailed Technologies, LLC, Three, Daniel Sun, John Stump, Travis Kay, Marc Guillemot, The Werken Company, Peter Niederwieser, Cedric Champeau, Concertant LLP & It'z Interactive Ltd, Jochen Theodorou, Alex Tkachman",
+      "versionInfo": "4.0.24"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Maven-org.apache.groovy-groovy-json-4.0.24-source-artifact",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "c25639b4cc67cc4b7d250b25a8dd6249d976d143"
+        }
+      ],
+      "copyrightText": "NONE",
+      "description": "Groovy: A powerful multi-faceted language for the JVM",
+      "downloadLocation": "https://repo.maven.apache.org/maven2/org/apache/groovy/groovy-json/4.0.24/groovy-json-4.0.24-sources.jar",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE_MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:maven/org.apache.groovy/groovy-json@4.0.24"
+        }
+      ],
+      "filesAnalyzed": false,
+      "homepage": "https://groovy-lang.org",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "Apache-2.0",
+      "name": "groovy-json",
+      "originator": "Person: Andre Steingress, Roshan Dawrani, Apache Software Foundation, Remko Popma, Leadingcare, javanicus, Guillaume Alleon, Karakun AG, The Wilson Partnership, Pilho Kim, Chris Poirier, CTSR.de, Jason Dillon, Kasper Nielsen, Dacelo WebDevelopment, Tim Yates, Thomson Reuters, Danno Ferrin, Hamlet D'Arcy, Google, James Williams, Andres Almiray, Graeme Rocher, IFCX.org, Zohar Melamed, Core Developers Network, OCI, Australia, Pascal Schumacher, Sam Pullara, ThoughtWorks, Dovetailed Technologies, LLC, Three, Daniel Sun, John Stump, Travis Kay, Marc Guillemot, The Werken Company, Peter Niederwieser, Cedric Champeau, Concertant LLP & It'z Interactive Ltd, Jochen Theodorou, Alex Tkachman",
+      "supplier": "Person: Andre Steingress, Roshan Dawrani, Apache Software Foundation, Remko Popma, Leadingcare, javanicus, Guillaume Alleon, Karakun AG, The Wilson Partnership, Pilho Kim, Chris Poirier, CTSR.de, Jason Dillon, Kasper Nielsen, Dacelo WebDevelopment, Tim Yates, Thomson Reuters, Danno Ferrin, Hamlet D'Arcy, Google, James Williams, Andres Almiray, Graeme Rocher, IFCX.org, Zohar Melamed, Core Developers Network, OCI, Australia, Pascal Schumacher, Sam Pullara, ThoughtWorks, Dovetailed Technologies, LLC, Three, Daniel Sun, John Stump, Travis Kay, Marc Guillemot, The Werken Company, Peter Niederwieser, Cedric Champeau, Concertant LLP & It'z Interactive Ltd, Jochen Theodorou, Alex Tkachman",
+      "versionInfo": "4.0.24"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Maven-org.apache.logging.log4j-log4j-api-2.23.1",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "9c15c29c526d9c6783049c0a77722693c66706e1"
+        }
+      ],
+      "copyrightText": "NONE",
+      "description": "The Apache Log4j API",
+      "downloadLocation": "https://repo.maven.apache.org/maven2/org/apache/logging/log4j/log4j-api/2.23.1/log4j-api-2.23.1.jar",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE_MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:maven/org.apache.logging.log4j/log4j-api@2.23.1"
+        }
+      ],
+      "filesAnalyzed": false,
+      "homepage": "https://logging.apache.org/log4j/2.x/log4j/log4j-api/",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "Apache-2.0",
+      "name": "log4j-api",
+      "originator": "Person: Remko Popma, Carter Kozak, Raman Gupta, Volkan Yazıcı, Spotify, Nick Williams, Nextiva, Apple, Ron Grabowski, Scott Deboy, Bruce Brouwer, The Apache Software Foundation, Christian Grobmeier, Piotr P. Karwasz",
+      "supplier": "Person: Remko Popma, Carter Kozak, Raman Gupta, Volkan Yazıcı, Spotify, Nick Williams, Nextiva, Apple, Ron Grabowski, Scott Deboy, Bruce Brouwer, The Apache Software Foundation, Christian Grobmeier, Piotr P. Karwasz",
+      "versionInfo": "2.23.1"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Maven-org.apache.logging.log4j-log4j-api-2.23.1-vcs",
+      "copyrightText": "NONE",
+      "description": "The Apache Log4j API",
+      "downloadLocation": "git+https://github.com/apache/logging-log4j2.git",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE_MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:maven/org.apache.logging.log4j/log4j-api@2.23.1"
+        }
+      ],
+      "filesAnalyzed": false,
+      "homepage": "https://logging.apache.org/log4j/2.x/log4j/log4j-api/",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "Apache-2.0",
+      "name": "log4j-api",
+      "originator": "Person: Remko Popma, Carter Kozak, Raman Gupta, Volkan Yazıcı, Spotify, Nick Williams, Nextiva, Apple, Ron Grabowski, Scott Deboy, Bruce Brouwer, The Apache Software Foundation, Christian Grobmeier, Piotr P. Karwasz",
+      "supplier": "Person: Remko Popma, Carter Kozak, Raman Gupta, Volkan Yazıcı, Spotify, Nick Williams, Nextiva, Apple, Ron Grabowski, Scott Deboy, Bruce Brouwer, The Apache Software Foundation, Christian Grobmeier, Piotr P. Karwasz",
+      "versionInfo": "2.23.1"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Maven-org.apache.logging.log4j-log4j-api-2.23.1-source-artifact",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "b504efc545603fa3364ae397fe733cb9f527e67e"
+        }
+      ],
+      "copyrightText": "NONE",
+      "description": "The Apache Log4j API",
+      "downloadLocation": "https://repo.maven.apache.org/maven2/org/apache/logging/log4j/log4j-api/2.23.1/log4j-api-2.23.1-sources.jar",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE_MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:maven/org.apache.logging.log4j/log4j-api@2.23.1"
+        }
+      ],
+      "filesAnalyzed": false,
+      "homepage": "https://logging.apache.org/log4j/2.x/log4j/log4j-api/",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "Apache-2.0",
+      "name": "log4j-api",
+      "originator": "Person: Remko Popma, Carter Kozak, Raman Gupta, Volkan Yazıcı, Spotify, Nick Williams, Nextiva, Apple, Ron Grabowski, Scott Deboy, Bruce Brouwer, The Apache Software Foundation, Christian Grobmeier, Piotr P. Karwasz",
+      "supplier": "Person: Remko Popma, Carter Kozak, Raman Gupta, Volkan Yazıcı, Spotify, Nick Williams, Nextiva, Apple, Ron Grabowski, Scott Deboy, Bruce Brouwer, The Apache Software Foundation, Christian Grobmeier, Piotr P. Karwasz",
+      "versionInfo": "2.23.1"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Maven-org.apache.logging.log4j-log4j-core-2.23.1",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "905802940e2c78042d75b837c136ac477d2b4e4d"
+        }
+      ],
+      "copyrightText": "NONE",
+      "description": "The Apache Log4j Implementation",
+      "downloadLocation": "https://repo.maven.apache.org/maven2/org/apache/logging/log4j/log4j-core/2.23.1/log4j-core-2.23.1.jar",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE_MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:maven/org.apache.logging.log4j/log4j-core@2.23.1"
+        }
+      ],
+      "filesAnalyzed": false,
+      "homepage": "https://logging.apache.org/log4j/2.x/log4j/log4j-core/",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "Apache-2.0",
+      "name": "log4j-core",
+      "originator": "Person: Remko Popma, Carter Kozak, Raman Gupta, Volkan Yazıcı, Spotify, Nick Williams, Nextiva, Apple, Ron Grabowski, Scott Deboy, Bruce Brouwer, The Apache Software Foundation, Christian Grobmeier, Piotr P. Karwasz",
+      "supplier": "Person: Remko Popma, Carter Kozak, Raman Gupta, Volkan Yazıcı, Spotify, Nick Williams, Nextiva, Apple, Ron Grabowski, Scott Deboy, Bruce Brouwer, The Apache Software Foundation, Christian Grobmeier, Piotr P. Karwasz",
+      "versionInfo": "2.23.1"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Maven-org.apache.logging.log4j-log4j-core-2.23.1-vcs",
+      "copyrightText": "NONE",
+      "description": "The Apache Log4j Implementation",
+      "downloadLocation": "git+https://github.com/apache/logging-log4j2.git",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE_MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:maven/org.apache.logging.log4j/log4j-core@2.23.1"
+        }
+      ],
+      "filesAnalyzed": false,
+      "homepage": "https://logging.apache.org/log4j/2.x/log4j/log4j-core/",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "Apache-2.0",
+      "name": "log4j-core",
+      "originator": "Person: Remko Popma, Carter Kozak, Raman Gupta, Volkan Yazıcı, Spotify, Nick Williams, Nextiva, Apple, Ron Grabowski, Scott Deboy, Bruce Brouwer, The Apache Software Foundation, Christian Grobmeier, Piotr P. Karwasz",
+      "supplier": "Person: Remko Popma, Carter Kozak, Raman Gupta, Volkan Yazıcı, Spotify, Nick Williams, Nextiva, Apple, Ron Grabowski, Scott Deboy, Bruce Brouwer, The Apache Software Foundation, Christian Grobmeier, Piotr P. Karwasz",
+      "versionInfo": "2.23.1"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Maven-org.apache.logging.log4j-log4j-core-2.23.1-source-artifact",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "cd9f7e391254473ea47e0cce180f56c59dff5cce"
+        }
+      ],
+      "copyrightText": "NONE",
+      "description": "The Apache Log4j Implementation",
+      "downloadLocation": "https://repo.maven.apache.org/maven2/org/apache/logging/log4j/log4j-core/2.23.1/log4j-core-2.23.1-sources.jar",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE_MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:maven/org.apache.logging.log4j/log4j-core@2.23.1"
+        }
+      ],
+      "filesAnalyzed": false,
+      "homepage": "https://logging.apache.org/log4j/2.x/log4j/log4j-core/",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "Apache-2.0",
+      "name": "log4j-core",
+      "originator": "Person: Remko Popma, Carter Kozak, Raman Gupta, Volkan Yazıcı, Spotify, Nick Williams, Nextiva, Apple, Ron Grabowski, Scott Deboy, Bruce Brouwer, The Apache Software Foundation, Christian Grobmeier, Piotr P. Karwasz",
+      "supplier": "Person: Remko Popma, Carter Kozak, Raman Gupta, Volkan Yazıcı, Spotify, Nick Williams, Nextiva, Apple, Ron Grabowski, Scott Deboy, Bruce Brouwer, The Apache Software Foundation, Christian Grobmeier, Piotr P. Karwasz",
+      "versionInfo": "2.23.1"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Maven-org.apiguardian-apiguardian-api-1.1.2",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "a231e0d844d2721b0fa1b238006d15c6ded6842a"
+        }
+      ],
+      "copyrightText": "NONE",
+      "description": "@API Guardian",
+      "downloadLocation": "https://repo.maven.apache.org/maven2/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE_MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:maven/org.apiguardian/apiguardian-api@1.1.2"
+        }
+      ],
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/apiguardian-team/apiguardian",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "Apache-2.0",
+      "name": "apiguardian-api",
+      "originator": "Person: @API Guardian Team",
+      "supplier": "Person: @API Guardian Team",
+      "versionInfo": "1.1.2"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Maven-org.apiguardian-apiguardian-api-1.1.2-vcs",
+      "copyrightText": "NONE",
+      "description": "@API Guardian",
+      "downloadLocation": "git+https://github.com/apiguardian-team/apiguardian.git",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE_MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:maven/org.apiguardian/apiguardian-api@1.1.2"
+        }
+      ],
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/apiguardian-team/apiguardian",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "Apache-2.0",
+      "name": "apiguardian-api",
+      "originator": "Person: @API Guardian Team",
+      "supplier": "Person: @API Guardian Team",
+      "versionInfo": "1.1.2"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Maven-org.apiguardian-apiguardian-api-1.1.2-source-artifact",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "e0787a997746ac32639e0bf3cb27af8dce8a3428"
+        }
+      ],
+      "copyrightText": "NONE",
+      "description": "@API Guardian",
+      "downloadLocation": "https://repo.maven.apache.org/maven2/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2-sources.jar",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE_MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:maven/org.apiguardian/apiguardian-api@1.1.2"
+        }
+      ],
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/apiguardian-team/apiguardian",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "Apache-2.0",
+      "name": "apiguardian-api",
+      "originator": "Person: @API Guardian Team",
+      "supplier": "Person: @API Guardian Team",
+      "versionInfo": "1.1.2"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Maven-org.hamcrest-hamcrest-2.2",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "1820c0968dba3a11a1b30669bb1f01978a91dedc"
+        }
+      ],
+      "copyrightText": "NONE",
+      "description": "Core API and libraries of hamcrest matcher framework.",
+      "downloadLocation": "https://repo.maven.apache.org/maven2/org/hamcrest/hamcrest/2.2/hamcrest-2.2.jar",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE_MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:maven/org.hamcrest/hamcrest@2.2"
+        }
+      ],
+      "filesAnalyzed": false,
+      "homepage": "http://hamcrest.org/JavaHamcrest/",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "BSD-3-Clause",
+      "name": "hamcrest",
+      "originator": "Person: Nat Pryce, Joe Walnes, Steve Freeman",
+      "supplier": "Person: Nat Pryce, Joe Walnes, Steve Freeman",
+      "versionInfo": "2.2"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Maven-org.hamcrest-hamcrest-2.2-vcs",
+      "copyrightText": "NONE",
+      "description": "Core API and libraries of hamcrest matcher framework.",
+      "downloadLocation": "git+ssh://github.com/hamcrest/JavaHamcrest.git",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE_MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:maven/org.hamcrest/hamcrest@2.2"
+        }
+      ],
+      "filesAnalyzed": false,
+      "homepage": "http://hamcrest.org/JavaHamcrest/",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "BSD-3-Clause",
+      "name": "hamcrest",
+      "originator": "Person: Nat Pryce, Joe Walnes, Steve Freeman",
+      "supplier": "Person: Nat Pryce, Joe Walnes, Steve Freeman",
+      "versionInfo": "2.2"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Maven-org.hamcrest-hamcrest-2.2-source-artifact",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "a0a13cfc629420efb587d954f982c4c6a100da25"
+        }
+      ],
+      "copyrightText": "NONE",
+      "description": "Core API and libraries of hamcrest matcher framework.",
+      "downloadLocation": "https://repo.maven.apache.org/maven2/org/hamcrest/hamcrest/2.2/hamcrest-2.2-sources.jar",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE_MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:maven/org.hamcrest/hamcrest@2.2"
+        }
+      ],
+      "filesAnalyzed": false,
+      "homepage": "http://hamcrest.org/JavaHamcrest/",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "BSD-3-Clause",
+      "name": "hamcrest",
+      "originator": "Person: Nat Pryce, Joe Walnes, Steve Freeman",
+      "supplier": "Person: Nat Pryce, Joe Walnes, Steve Freeman",
+      "versionInfo": "2.2"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Maven-org.junit.platform-junit-platform-commons-1.9.0",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "b727889107fc28c7460b21d1083212f8ce7602c6"
+        }
+      ],
+      "copyrightText": "NONE",
+      "description": "Module \"junit-platform-commons\" of JUnit 5.",
+      "downloadLocation": "https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-commons/1.9.0/junit-platform-commons-1.9.0.jar",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE_MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:maven/org.junit.platform/junit-platform-commons@1.9.0"
+        }
+      ],
+      "filesAnalyzed": false,
+      "homepage": "https://junit.org/junit5/",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "EPL-2.0",
+      "name": "junit-platform-commons",
+      "originator": "Person: Christian Stein, Juliette de Rancourt, Matthias Merdes, Sam Brannen, Johannes Link, Marc Philipp, Stefan Bechtold",
+      "supplier": "Person: Christian Stein, Juliette de Rancourt, Matthias Merdes, Sam Brannen, Johannes Link, Marc Philipp, Stefan Bechtold",
+      "versionInfo": "1.9.0"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Maven-org.junit.platform-junit-platform-commons-1.9.0-vcs",
+      "copyrightText": "NONE",
+      "description": "Module \"junit-platform-commons\" of JUnit 5.",
+      "downloadLocation": "git+https://github.com/junit-team/junit5.git",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE_MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:maven/org.junit.platform/junit-platform-commons@1.9.0"
+        }
+      ],
+      "filesAnalyzed": false,
+      "homepage": "https://junit.org/junit5/",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "EPL-2.0",
+      "name": "junit-platform-commons",
+      "originator": "Person: Christian Stein, Juliette de Rancourt, Matthias Merdes, Sam Brannen, Johannes Link, Marc Philipp, Stefan Bechtold",
+      "supplier": "Person: Christian Stein, Juliette de Rancourt, Matthias Merdes, Sam Brannen, Johannes Link, Marc Philipp, Stefan Bechtold",
+      "versionInfo": "1.9.0"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Maven-org.junit.platform-junit-platform-commons-1.9.0-source-artifact",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "18dd59a6622942632cfc7a38c2feae4a3066fc7c"
+        }
+      ],
+      "copyrightText": "NONE",
+      "description": "Module \"junit-platform-commons\" of JUnit 5.",
+      "downloadLocation": "https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-commons/1.9.0/junit-platform-commons-1.9.0-sources.jar",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE_MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:maven/org.junit.platform/junit-platform-commons@1.9.0"
+        }
+      ],
+      "filesAnalyzed": false,
+      "homepage": "https://junit.org/junit5/",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "EPL-2.0",
+      "name": "junit-platform-commons",
+      "originator": "Person: Christian Stein, Juliette de Rancourt, Matthias Merdes, Sam Brannen, Johannes Link, Marc Philipp, Stefan Bechtold",
+      "supplier": "Person: Christian Stein, Juliette de Rancourt, Matthias Merdes, Sam Brannen, Johannes Link, Marc Philipp, Stefan Bechtold",
+      "versionInfo": "1.9.0"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Maven-org.junit.platform-junit-platform-engine-1.9.0",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "bd46891f01817b5ffdd368cb0482a34746610acb"
+        }
+      ],
+      "copyrightText": "NONE",
+      "description": "Module \"junit-platform-engine\" of JUnit 5.",
+      "downloadLocation": "https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-engine/1.9.0/junit-platform-engine-1.9.0.jar",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE_MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:maven/org.junit.platform/junit-platform-engine@1.9.0"
+        }
+      ],
+      "filesAnalyzed": false,
+      "homepage": "https://junit.org/junit5/",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "EPL-2.0",
+      "name": "junit-platform-engine",
+      "originator": "Person: Christian Stein, Juliette de Rancourt, Matthias Merdes, Sam Brannen, Johannes Link, Marc Philipp, Stefan Bechtold",
+      "supplier": "Person: Christian Stein, Juliette de Rancourt, Matthias Merdes, Sam Brannen, Johannes Link, Marc Philipp, Stefan Bechtold",
+      "versionInfo": "1.9.0"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Maven-org.junit.platform-junit-platform-engine-1.9.0-vcs",
+      "copyrightText": "NONE",
+      "description": "Module \"junit-platform-engine\" of JUnit 5.",
+      "downloadLocation": "git+https://github.com/junit-team/junit5.git",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE_MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:maven/org.junit.platform/junit-platform-engine@1.9.0"
+        }
+      ],
+      "filesAnalyzed": false,
+      "homepage": "https://junit.org/junit5/",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "EPL-2.0",
+      "name": "junit-platform-engine",
+      "originator": "Person: Christian Stein, Juliette de Rancourt, Matthias Merdes, Sam Brannen, Johannes Link, Marc Philipp, Stefan Bechtold",
+      "supplier": "Person: Christian Stein, Juliette de Rancourt, Matthias Merdes, Sam Brannen, Johannes Link, Marc Philipp, Stefan Bechtold",
+      "versionInfo": "1.9.0"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Maven-org.junit.platform-junit-platform-engine-1.9.0-source-artifact",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "bda902e43fe1f62674224452defd31f4c251e29d"
+        }
+      ],
+      "copyrightText": "NONE",
+      "description": "Module \"junit-platform-engine\" of JUnit 5.",
+      "downloadLocation": "https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-engine/1.9.0/junit-platform-engine-1.9.0-sources.jar",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE_MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:maven/org.junit.platform/junit-platform-engine@1.9.0"
+        }
+      ],
+      "filesAnalyzed": false,
+      "homepage": "https://junit.org/junit5/",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "EPL-2.0",
+      "name": "junit-platform-engine",
+      "originator": "Person: Christian Stein, Juliette de Rancourt, Matthias Merdes, Sam Brannen, Johannes Link, Marc Philipp, Stefan Bechtold",
+      "supplier": "Person: Christian Stein, Juliette de Rancourt, Matthias Merdes, Sam Brannen, Johannes Link, Marc Philipp, Stefan Bechtold",
+      "versionInfo": "1.9.0"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Maven-org.opentest4j-opentest4j-1.2.0",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "28c11eb91f9b6d8e200631d46e20a7f407f2a046"
+        }
+      ],
+      "copyrightText": "NONE",
+      "description": "Open Test Alliance for the JVM",
+      "downloadLocation": "https://repo.maven.apache.org/maven2/org/opentest4j/opentest4j/1.2.0/opentest4j-1.2.0.jar",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE_MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:maven/org.opentest4j/opentest4j@1.2.0"
+        }
+      ],
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/ota4j-team/opentest4j",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "Apache-2.0",
+      "name": "opentest4j",
+      "originator": "Person: Matthias Merdes, Sam Brannen, Johannes Link, Marc Philipp, Stefan Bechtold",
+      "supplier": "Person: Matthias Merdes, Sam Brannen, Johannes Link, Marc Philipp, Stefan Bechtold",
+      "versionInfo": "1.2.0"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Maven-org.opentest4j-opentest4j-1.2.0-vcs",
+      "copyrightText": "NONE",
+      "description": "Open Test Alliance for the JVM",
+      "downloadLocation": "git+https://github.com/ota4j-team/opentest4j.git",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE_MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:maven/org.opentest4j/opentest4j@1.2.0"
+        }
+      ],
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/ota4j-team/opentest4j",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "Apache-2.0",
+      "name": "opentest4j",
+      "originator": "Person: Matthias Merdes, Sam Brannen, Johannes Link, Marc Philipp, Stefan Bechtold",
+      "supplier": "Person: Matthias Merdes, Sam Brannen, Johannes Link, Marc Philipp, Stefan Bechtold",
+      "versionInfo": "1.2.0"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Maven-org.opentest4j-opentest4j-1.2.0-source-artifact",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "41d55b3c2254de9837b4ec8923cbd371b8a7eab5"
+        }
+      ],
+      "copyrightText": "NONE",
+      "description": "Open Test Alliance for the JVM",
+      "downloadLocation": "https://repo.maven.apache.org/maven2/org/opentest4j/opentest4j/1.2.0/opentest4j-1.2.0-sources.jar",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE_MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:maven/org.opentest4j/opentest4j@1.2.0"
+        }
+      ],
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/ota4j-team/opentest4j",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "Apache-2.0",
+      "name": "opentest4j",
+      "originator": "Person: Matthias Merdes, Sam Brannen, Johannes Link, Marc Philipp, Stefan Bechtold",
+      "supplier": "Person: Matthias Merdes, Sam Brannen, Johannes Link, Marc Philipp, Stefan Bechtold",
+      "versionInfo": "1.2.0"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Maven-org.spockframework-spock-core-2.3-groovy-4.0",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "8861b2590bb8e4709b052fb4ed6da3de98e734d9"
+        }
+      ],
+      "copyrightText": "NONE",
+      "description": "Spock is a testing and specification framework for Java and Groovy applications.\nWhat makes it stand out from the crowd is its beautiful and highly expressive specification language.\nThanks to its JUnit runner, Spock is compatible with most IDEs, build tools, and continuous integration servers.\nSpock is inspired from JUnit, jMock, RSpec, Groovy, Scala, Vulcans, and other fascinating life forms.",
+      "downloadLocation": "https://repo.maven.apache.org/maven2/org/spockframework/spock-core/2.3-groovy-4.0/spock-core-2.3-groovy-4.0.jar",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE_MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:maven/org.spockframework/spock-core@2.3-groovy-4.0"
+        }
+      ],
+      "filesAnalyzed": false,
+      "homepage": "https://spockframework.org",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "Apache-2.0",
+      "name": "spock-core",
+      "originator": "Person: Luke Daley, Peter Niederwieser, Leonard Brünings",
+      "supplier": "Person: Luke Daley, Peter Niederwieser, Leonard Brünings",
+      "versionInfo": "2.3-groovy-4.0"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Maven-org.spockframework-spock-core-2.3-groovy-4.0-vcs",
+      "copyrightText": "NONE",
+      "description": "Spock is a testing and specification framework for Java and Groovy applications.\nWhat makes it stand out from the crowd is its beautiful and highly expressive specification language.\nThanks to its JUnit runner, Spock is compatible with most IDEs, build tools, and continuous integration servers.\nSpock is inspired from JUnit, jMock, RSpec, Groovy, Scala, Vulcans, and other fascinating life forms.",
+      "downloadLocation": "git+https://github.com/spockframework/spock.git",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE_MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:maven/org.spockframework/spock-core@2.3-groovy-4.0"
+        }
+      ],
+      "filesAnalyzed": false,
+      "homepage": "https://spockframework.org",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "Apache-2.0",
+      "name": "spock-core",
+      "originator": "Person: Luke Daley, Peter Niederwieser, Leonard Brünings",
+      "supplier": "Person: Luke Daley, Peter Niederwieser, Leonard Brünings",
+      "versionInfo": "2.3-groovy-4.0"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Maven-org.spockframework-spock-core-2.3-groovy-4.0-source-artifact",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "e6a48ae5d98df3ad8b6081be67647cd9a089e263"
+        }
+      ],
+      "copyrightText": "NONE",
+      "description": "Spock is a testing and specification framework for Java and Groovy applications.\nWhat makes it stand out from the crowd is its beautiful and highly expressive specification language.\nThanks to its JUnit runner, Spock is compatible with most IDEs, build tools, and continuous integration servers.\nSpock is inspired from JUnit, jMock, RSpec, Groovy, Scala, Vulcans, and other fascinating life forms.",
+      "downloadLocation": "https://repo.maven.apache.org/maven2/org/spockframework/spock-core/2.3-groovy-4.0/spock-core-2.3-groovy-4.0-sources.jar",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE_MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:maven/org.spockframework/spock-core@2.3-groovy-4.0"
+        }
+      ],
+      "filesAnalyzed": false,
+      "homepage": "https://spockframework.org",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "Apache-2.0",
+      "name": "spock-core",
+      "originator": "Person: Luke Daley, Peter Niederwieser, Leonard Brünings",
+      "supplier": "Person: Luke Daley, Peter Niederwieser, Leonard Brünings",
+      "versionInfo": "2.3-groovy-4.0"
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-Package-Maven-commons-io-commons-io-2.16.1",
+      "relationshipType": "GENERATED_FROM",
+      "relatedSpdxElement": "SPDXRef-Package-Maven-commons-io-commons-io-2.16.1-source-artifact"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Maven-commons-io-commons-io-2.16.1",
+      "relationshipType": "GENERATED_FROM",
+      "relatedSpdxElement": "SPDXRef-Package-Maven-commons-io-commons-io-2.16.1-vcs"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Maven-org.apache.groovy-groovy-4.0.24",
+      "relationshipType": "GENERATED_FROM",
+      "relatedSpdxElement": "SPDXRef-Package-Maven-org.apache.groovy-groovy-4.0.24-source-artifact"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Maven-org.apache.groovy-groovy-4.0.24",
+      "relationshipType": "GENERATED_FROM",
+      "relatedSpdxElement": "SPDXRef-Package-Maven-org.apache.groovy-groovy-4.0.24-vcs"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Maven-org.apache.groovy-groovy-json-4.0.24",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-Maven-org.apache.groovy-groovy-4.0.24"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Maven-org.apache.groovy-groovy-json-4.0.24",
+      "relationshipType": "GENERATED_FROM",
+      "relatedSpdxElement": "SPDXRef-Package-Maven-org.apache.groovy-groovy-json-4.0.24-source-artifact"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Maven-org.apache.groovy-groovy-json-4.0.24",
+      "relationshipType": "GENERATED_FROM",
+      "relatedSpdxElement": "SPDXRef-Package-Maven-org.apache.groovy-groovy-json-4.0.24-vcs"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Maven-org.apache.logging.log4j-log4j-api-2.23.1",
+      "relationshipType": "GENERATED_FROM",
+      "relatedSpdxElement": "SPDXRef-Package-Maven-org.apache.logging.log4j-log4j-api-2.23.1-source-artifact"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Maven-org.apache.logging.log4j-log4j-api-2.23.1",
+      "relationshipType": "GENERATED_FROM",
+      "relatedSpdxElement": "SPDXRef-Package-Maven-org.apache.logging.log4j-log4j-api-2.23.1-vcs"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Maven-org.apache.logging.log4j-log4j-core-2.23.1",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-Maven-org.apache.logging.log4j-log4j-api-2.23.1"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Maven-org.apache.logging.log4j-log4j-core-2.23.1",
+      "relationshipType": "GENERATED_FROM",
+      "relatedSpdxElement": "SPDXRef-Package-Maven-org.apache.logging.log4j-log4j-core-2.23.1-source-artifact"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Maven-org.apache.logging.log4j-log4j-core-2.23.1",
+      "relationshipType": "GENERATED_FROM",
+      "relatedSpdxElement": "SPDXRef-Package-Maven-org.apache.logging.log4j-log4j-core-2.23.1-vcs"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Maven-org.apiguardian-apiguardian-api-1.1.2",
+      "relationshipType": "GENERATED_FROM",
+      "relatedSpdxElement": "SPDXRef-Package-Maven-org.apiguardian-apiguardian-api-1.1.2-source-artifact"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Maven-org.apiguardian-apiguardian-api-1.1.2",
+      "relationshipType": "GENERATED_FROM",
+      "relatedSpdxElement": "SPDXRef-Package-Maven-org.apiguardian-apiguardian-api-1.1.2-vcs"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Maven-org.hamcrest-hamcrest-2.2",
+      "relationshipType": "GENERATED_FROM",
+      "relatedSpdxElement": "SPDXRef-Package-Maven-org.hamcrest-hamcrest-2.2-source-artifact"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Maven-org.hamcrest-hamcrest-2.2",
+      "relationshipType": "GENERATED_FROM",
+      "relatedSpdxElement": "SPDXRef-Package-Maven-org.hamcrest-hamcrest-2.2-vcs"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Maven-org.junit.platform-junit-platform-commons-1.9.0",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-Maven-org.apiguardian-apiguardian-api-1.1.2"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Maven-org.junit.platform-junit-platform-commons-1.9.0",
+      "relationshipType": "GENERATED_FROM",
+      "relatedSpdxElement": "SPDXRef-Package-Maven-org.junit.platform-junit-platform-commons-1.9.0-source-artifact"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Maven-org.junit.platform-junit-platform-commons-1.9.0",
+      "relationshipType": "GENERATED_FROM",
+      "relatedSpdxElement": "SPDXRef-Package-Maven-org.junit.platform-junit-platform-commons-1.9.0-vcs"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Maven-org.junit.platform-junit-platform-engine-1.9.0",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-Maven-org.apiguardian-apiguardian-api-1.1.2"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Maven-org.junit.platform-junit-platform-engine-1.9.0",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-Maven-org.junit.platform-junit-platform-commons-1.9.0"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Maven-org.junit.platform-junit-platform-engine-1.9.0",
+      "relationshipType": "GENERATED_FROM",
+      "relatedSpdxElement": "SPDXRef-Package-Maven-org.junit.platform-junit-platform-engine-1.9.0-source-artifact"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Maven-org.junit.platform-junit-platform-engine-1.9.0",
+      "relationshipType": "GENERATED_FROM",
+      "relatedSpdxElement": "SPDXRef-Package-Maven-org.junit.platform-junit-platform-engine-1.9.0-vcs"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Maven-org.junit.platform-junit-platform-engine-1.9.0",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-Maven-org.opentest4j-opentest4j-1.2.0"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Maven-org.opentest4j-opentest4j-1.2.0",
+      "relationshipType": "GENERATED_FROM",
+      "relatedSpdxElement": "SPDXRef-Package-Maven-org.opentest4j-opentest4j-1.2.0-source-artifact"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Maven-org.opentest4j-opentest4j-1.2.0",
+      "relationshipType": "GENERATED_FROM",
+      "relatedSpdxElement": "SPDXRef-Package-Maven-org.opentest4j-opentest4j-1.2.0-vcs"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Maven-org.spockframework-spock-core-2.3-groovy-4.0",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-Maven-org.apache.groovy-groovy-4.0.24"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Maven-org.spockframework-spock-core-2.3-groovy-4.0",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-Maven-org.hamcrest-hamcrest-2.2"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Maven-org.spockframework-spock-core-2.3-groovy-4.0",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-Maven-org.junit.platform-junit-platform-engine-1.9.0"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Maven-org.spockframework-spock-core-2.3-groovy-4.0",
+      "relationshipType": "GENERATED_FROM",
+      "relatedSpdxElement": "SPDXRef-Package-Maven-org.spockframework-spock-core-2.3-groovy-4.0-source-artifact"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Maven-org.spockframework-spock-core-2.3-groovy-4.0",
+      "relationshipType": "GENERATED_FROM",
+      "relatedSpdxElement": "SPDXRef-Package-Maven-org.spockframework-spock-core-2.3-groovy-4.0-vcs"
+    },
+    {
+      "spdxElementId": "SPDXRef-Project-Gradle-groovy-sbom",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-Maven-commons-io-commons-io-2.16.1"
+    },
+    {
+      "spdxElementId": "SPDXRef-Project-Gradle-groovy-sbom",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-Maven-org.apache.groovy-groovy-4.0.24"
+    },
+    {
+      "spdxElementId": "SPDXRef-Project-Gradle-groovy-sbom",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-Maven-org.apache.groovy-groovy-json-4.0.24"
+    },
+    {
+      "spdxElementId": "SPDXRef-Project-Gradle-groovy-sbom",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-Maven-org.apache.logging.log4j-log4j-api-2.23.1"
+    },
+    {
+      "spdxElementId": "SPDXRef-Project-Gradle-groovy-sbom",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-Maven-org.apache.logging.log4j-log4j-core-2.23.1"
+    },
+    {
+      "spdxElementId": "SPDXRef-Project-Gradle-groovy-sbom",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-Maven-org.spockframework-spock-core-2.3-groovy-4.0"
+    }
+  ]
+}

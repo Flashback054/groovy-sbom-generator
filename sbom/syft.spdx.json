@@ -1,0 +1,753 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": ".",
+  "documentNamespace": "https://anchore.com/syft/dir/f2ba7234-5df5-4536-8723-6a44110210f7",
+  "creationInfo": {
+    "licenseListVersion": "3.27",
+    "creators": ["Organization: Anchore, Inc", "Tool: syft-1.40.1"],
+    "created": "2026-01-22T09:31:23Z"
+  },
+  "packages": [
+    {
+      "name": "commons-io",
+      "SPDXID": "SPDXRef-Package-java-archive-commons-io-0afc2a3678283e00",
+      "versionInfo": "2.16.1",
+      "supplier": "Organization: The Apache Software Foundation",
+      "originator": "Organization: The Apache Software Foundation",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "377d592e740dc77124e0901291dbfaa6810a200e"
+        }
+      ],
+      "sourceInfo": "acquired package info from installed java archive: /build/distributions/groovy-sbom.zip",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "Apache-2.0",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:apache:commons-io:2.16.1:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:apache:commons_io:2.16.1:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:apache:commons:2.16.1:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:maven/commons-io/commons-io@2.16.1"
+        }
+      ]
+    },
+    {
+      "name": "gradle-wrapper",
+      "SPDXID": "SPDXRef-Package-java-archive-gradle-wrapper-3037d78a44627329",
+      "versionInfo": "UNKNOWN",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "acb0e15fdf618e7342f7fcf9306356c8e18b62ce"
+        }
+      ],
+      "sourceInfo": "acquired package info from installed java archive: /gradle/wrapper/gradle-wrapper.jar",
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:org.gradle.wrapper.GradleWrapperMain:GradleWrapperMain:*:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:org.gradle.wrapper.GradleWrapperMain:gradle-wrapper:*:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:org.gradle.wrapper.GradleWrapperMain:gradle_wrapper:*:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:org.gradle.wrapper.GradleWrapperMain:wrapper:*:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:GradleWrapperMain:GradleWrapperMain:*:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:GradleWrapperMain:gradle-wrapper:*:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:GradleWrapperMain:gradle_wrapper:*:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:gradle-wrapper:GradleWrapperMain:*:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:gradle_wrapper:GradleWrapperMain:*:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:gradle-wrapper:gradle-wrapper:*:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:gradle-wrapper:gradle_wrapper:*:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:gradle_wrapper:gradle-wrapper:*:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:gradle_wrapper:gradle_wrapper:*:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:GradleWrapperMain:wrapper:*:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:wrapper:GradleWrapperMain:*:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:gradle:GradleWrapperMain:*:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:gradle-wrapper:wrapper:*:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:gradle_wrapper:wrapper:*:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:wrapper:gradle-wrapper:*:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:wrapper:gradle_wrapper:*:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:gradle:gradle-wrapper:*:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:gradle:gradle_wrapper:*:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:wrapper:wrapper:*:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:gradle:wrapper:*:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:maven/org.gradle.wrapper.GradleWrapperMain/gradle-wrapper"
+        }
+      ]
+    },
+    {
+      "name": "groovy",
+      "SPDXID": "SPDXRef-Package-java-archive-groovy-6f7a2f4017f99a97",
+      "versionInfo": "4.0.24",
+      "supplier": "Organization: The Apache Software Foundation",
+      "originator": "Organization: The Apache Software Foundation",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "1ebfbe13ba203625f53bab37a895954b2c160508"
+        }
+      ],
+      "sourceInfo": "acquired package info from installed java archive: /build/distributions/groovy-sbom.zip",
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:apache-software-foundation:groovy:4.0.24:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:apache_software_foundation:groovy:4.0.24:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:org.codehaus.groovy:groovy:4.0.24:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:codehaus:groovy:4.0.24:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:groovy:groovy:4.0.24:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:maven/org.codehaus.groovy/groovy@4.0.24"
+        }
+      ]
+    },
+    {
+      "name": "groovy-json",
+      "SPDXID": "SPDXRef-Package-java-archive-groovy-json-fadedd57589dbfed",
+      "versionInfo": "4.0.24",
+      "supplier": "Organization: The Apache Software Foundation",
+      "originator": "Organization: The Apache Software Foundation",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        { 
+          "algorithm": "SHA1",
+          "checksumValue": "a735e5b44d96e17d1c370625a493e6a8a7e11be8"
+        }
+      ],
+      "sourceInfo": "acquired package info from installed java archive: /build/distributions/groovy-sbom.zip",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:apache-software-foundation:groovy-json:4.0.24:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:apache-software-foundation:groovy_json:4.0.24:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:apache_software_foundation:groovy-json:4.0.24:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:apache_software_foundation:groovy_json:4.0.24:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:apache-software-foundation:groovy:4.0.24:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:apache_software_foundation:groovy:4.0.24:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:org.codehaus.groovy:groovy-json:4.0.24:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:org.codehaus.groovy:groovy_json:4.0.24:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:org.codehaus.groovy:groovy:4.0.24:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:groovy-json:groovy-json:4.0.24:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:groovy-json:groovy_json:4.0.24:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:groovy_json:groovy-json:4.0.24:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:groovy_json:groovy_json:4.0.24:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:codehaus:groovy-json:4.0.24:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:codehaus:groovy_json:4.0.24:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:groovy-json:groovy:4.0.24:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:groovy:groovy-json:4.0.24:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:groovy:groovy_json:4.0.24:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:groovy_json:groovy:4.0.24:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:codehaus:groovy:4.0.24:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:groovy:groovy:4.0.24:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:maven/org.codehaus.groovy/groovy-json@4.0.24"
+        }
+      ]
+    },
+    {
+      "name": "groovy-sbom",
+      "SPDXID": "SPDXRef-Package-java-archive-groovy-sbom-1c25023d04c051f6",
+      "versionInfo": "UNKNOWN",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "464d5e9e3d827baf020f1f069c05bb7aea384cff"
+        }
+      ],
+      "sourceInfo": "acquired package info from installed java archive: /build/distributions/groovy-sbom.zip",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:groovy-sbom:groovy-sbom:*:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:groovy-sbom:groovy_sbom:*:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:groovy_sbom:groovy-sbom:*:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:groovy_sbom:groovy_sbom:*:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:groovy:groovy-sbom:*:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:groovy:groovy_sbom:*:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:maven/groovy-sbom/groovy-sbom"
+        }
+      ]
+    },
+    {
+      "name": "groovy-sbom",
+      "SPDXID": "SPDXRef-Package-java-archive-groovy-sbom-4e78f7a422222161",
+      "versionInfo": "UNKNOWN",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "464d5e9e3d827baf020f1f069c05bb7aea384cff"
+        }
+      ],
+      "sourceInfo": "acquired package info from installed java archive: /build/libs/groovy-sbom.jar",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:groovy-sbom:groovy-sbom:*:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:groovy-sbom:groovy_sbom:*:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:groovy_sbom:groovy-sbom:*:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:groovy_sbom:groovy_sbom:*:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:groovy:groovy-sbom:*:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:groovy:groovy_sbom:*:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:maven/groovy-sbom/groovy-sbom"
+        }
+      ]
+    },
+    {
+      "name": "log4j-api",
+      "SPDXID": "SPDXRef-Package-java-archive-log4j-api-e8127472d341f529",
+      "versionInfo": "2.23.1",
+      "supplier": "Organization: The Apache Software Foundation",
+      "originator": "Organization: The Apache Software Foundation",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "9c15c29c526d9c6783049c0a77722693c66706e1"
+        }
+      ],
+      "sourceInfo": "acquired package info from installed java archive: /build/distributions/groovy-sbom.zip",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "LicenseRef--Apache-2.0--link--https---www.apache.org-licenses-LICENSE-2.0.txt-",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:apache:log4j-api:2.23.1:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:apache:log4j_api:2.23.1:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:apache:log4j:2.23.1:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:apache:api:2.23.1:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:maven/org.apache.logging.log4j/log4j-api@2.23.1"
+        }
+      ]
+    },
+    {
+      "name": "log4j-core",
+      "SPDXID": "SPDXRef-Package-java-archive-log4j-core-381bdabe45133246",
+      "versionInfo": "2.23.1",
+      "supplier": "Organization: The Apache Software Foundation",
+      "originator": "Organization: The Apache Software Foundation",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "905802940e2c78042d75b837c136ac477d2b4e4d"
+        }
+      ],
+      "sourceInfo": "acquired package info from installed java archive: /build/distributions/groovy-sbom.zip",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "LicenseRef--Apache-2.0--link--https---www.apache.org-licenses-LICENSE-2.0.txt-",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:apache:log4j-core:2.23.1:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:apache:log4j_core:2.23.1:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:apache:log4j:2.23.1:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "cpe23Type",
+          "referenceLocator": "cpe:2.3:a:apache:core:2.23.1:*:*:*:*:*:*:*"
+        },
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:maven/org.apache.logging.log4j/log4j-core@2.23.1"
+        }
+      ]
+    },
+    {
+      "name": ".",
+      "SPDXID": "SPDXRef-DocumentRoot-Directory-.",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "primaryPackagePurpose": "FILE"
+    }
+  ],
+  "files": [
+    {
+      "fileName": "build/distributions/groovy-sbom.zip",
+      "SPDXID": "SPDXRef-File-build-distributions-groovy-sbom.zip-f1d61f634693e07e",
+      "fileTypes": ["APPLICATION", "ARCHIVE"],
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "3df20c9f648b000f75e6a19cc73ceb9640a1c938"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "9637a145e6fc245c2aa37470c9146c8c264848d2a8cdddbbd1cd47f855dd5799"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": ["NOASSERTION"],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "build/libs/groovy-sbom.jar",
+      "SPDXID": "SPDXRef-File-build-libs-groovy-sbom.jar-e878651c3c1d7831",
+      "fileTypes": ["APPLICATION", "ARCHIVE"],
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "464d5e9e3d827baf020f1f069c05bb7aea384cff"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "17e4c6db91a702dc7bd810e313ae791624ed8cb3d070c436207a046c42e7d3a8"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": ["NOASSERTION"],
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "gradle/wrapper/gradle-wrapper.jar",
+      "SPDXID": "SPDXRef-File-gradle-wrapper-gradle-wrapper.jar-803860b7b0aaa5b6",
+      "fileTypes": ["APPLICATION", "ARCHIVE"],
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "acb0e15fdf618e7342f7fcf9306356c8e18b62ce"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "b3a875ddc1f044746e1b1a55f645584505f4a10438c1afea9f15e92a7c42ec13"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "licenseInfoInFiles": ["NOASSERTION"],
+      "copyrightText": "NOASSERTION"
+    }
+  ],
+  "hasExtractedLicensingInfos": [
+    {
+      "licenseId": "LicenseRef--Apache-2.0--link--https---www.apache.org-licenses-LICENSE-2.0.txt-",
+      "extractedText": "NOASSERTION",
+      "name": "\"Apache-2.0\";link=\"https://www.apache.org/licenses/LICENSE-2.0.txt\""
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-Package-java-archive-commons-io-0afc2a3678283e00",
+      "relatedSpdxElement": "SPDXRef-File-build-distributions-groovy-sbom.zip-f1d61f634693e07e",
+      "relationshipType": "OTHER",
+      "comment": "evident-by: indicates the package's existence is evident by the given file"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-java-archive-groovy-sbom-1c25023d04c051f6",
+      "relatedSpdxElement": "SPDXRef-File-build-distributions-groovy-sbom.zip-f1d61f634693e07e",
+      "relationshipType": "OTHER",
+      "comment": "evident-by: indicates the package's existence is evident by the given file"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-java-archive-gradle-wrapper-3037d78a44627329",
+      "relatedSpdxElement": "SPDXRef-File-gradle-wrapper-gradle-wrapper.jar-803860b7b0aaa5b6",
+      "relationshipType": "OTHER",
+      "comment": "evident-by: indicates the package's existence is evident by the given file"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-java-archive-log4j-core-381bdabe45133246",
+      "relatedSpdxElement": "SPDXRef-File-build-distributions-groovy-sbom.zip-f1d61f634693e07e",
+      "relationshipType": "OTHER",
+      "comment": "evident-by: indicates the package's existence is evident by the given file"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-java-archive-groovy-sbom-4e78f7a422222161",
+      "relatedSpdxElement": "SPDXRef-File-build-libs-groovy-sbom.jar-e878651c3c1d7831",
+      "relationshipType": "OTHER",
+      "comment": "evident-by: indicates the package's existence is evident by the given file"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-java-archive-groovy-6f7a2f4017f99a97",
+      "relatedSpdxElement": "SPDXRef-File-build-distributions-groovy-sbom.zip-f1d61f634693e07e",
+      "relationshipType": "OTHER",
+      "comment": "evident-by: indicates the package's existence is evident by the given file"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-java-archive-log4j-api-e8127472d341f529",
+      "relatedSpdxElement": "SPDXRef-File-build-distributions-groovy-sbom.zip-f1d61f634693e07e",
+      "relationshipType": "OTHER",
+      "comment": "evident-by: indicates the package's existence is evident by the given file"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-java-archive-groovy-json-fadedd57589dbfed",
+      "relatedSpdxElement": "SPDXRef-File-build-distributions-groovy-sbom.zip-f1d61f634693e07e",
+      "relationshipType": "OTHER",
+      "comment": "evident-by: indicates the package's existence is evident by the given file"
+    },
+    {
+      "spdxElementId": "SPDXRef-DocumentRoot-Directory-.",
+      "relatedSpdxElement": "SPDXRef-Package-java-archive-commons-io-0afc2a3678283e00",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-DocumentRoot-Directory-.",
+      "relatedSpdxElement": "SPDXRef-Package-java-archive-gradle-wrapper-3037d78a44627329",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-DocumentRoot-Directory-.",
+      "relatedSpdxElement": "SPDXRef-Package-java-archive-groovy-6f7a2f4017f99a97",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-DocumentRoot-Directory-.",
+      "relatedSpdxElement": "SPDXRef-Package-java-archive-groovy-json-fadedd57589dbfed",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-DocumentRoot-Directory-.",
+      "relatedSpdxElement": "SPDXRef-Package-java-archive-groovy-sbom-1c25023d04c051f6",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-DocumentRoot-Directory-.",
+      "relatedSpdxElement": "SPDXRef-Package-java-archive-groovy-sbom-4e78f7a422222161",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-DocumentRoot-Directory-.",
+      "relatedSpdxElement": "SPDXRef-Package-java-archive-log4j-api-e8127472d341f529",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-DocumentRoot-Directory-.",
+      "relatedSpdxElement": "SPDXRef-Package-java-archive-log4j-core-381bdabe45133246",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relatedSpdxElement": "SPDXRef-DocumentRoot-Directory-.",
+      "relationshipType": "DESCRIBES"
+    }
+  ]
+}
