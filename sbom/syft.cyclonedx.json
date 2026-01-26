@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
-  "serialNumber": "urn:uuid:7b06d3df-e875-4b21-b4bc-01c9f086c58b",
+  "serialNumber": "urn:uuid:00413072-5e5a-43c7-8411-7d618452e8b9",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-01-22T16:31:29+07:00",
+    "timestamp": "2026-01-26T07:38:53+07:00",
     "tools": {
       "components": [
         {
@@ -16,16 +16,26 @@
         }
       ]
     },
-    "component": { "bom-ref": "af63bd4c8601b7f1", "type": "file", "name": "." }
+    "component": {
+      "bom-ref": "199b49be84becab7",
+      "type": "file",
+      "name": "build"
+    }
   },
   "components": [
     {
-      "bom-ref": "pkg:maven/commons-io/commons-io@2.16.1?package-id=0afc2a3678283e00",
+      "bom-ref": "pkg:maven/commons-io/commons-io@2.16.1?package-id=4b9aa3f79764dd13",
       "type": "library",
       "group": "commons-io",
       "name": "commons-io",
       "version": "2.16.1",
-      "licenses": [{ "license": { "id": "Apache-2.0" } }],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
       "cpe": "cpe:2.3:a:apache:commons-io:2.16.1:*:*:*:*:*:*:*",
       "purl": "pkg:maven/commons-io/commons-io@2.16.1",
       "externalReferences": [
@@ -41,10 +51,22 @@
         }
       ],
       "properties": [
-        { "name": "syft:package:foundBy", "value": "java-archive-cataloger" },
-        { "name": "syft:package:language", "value": "java" },
-        { "name": "syft:package:type", "value": "java-archive" },
-        { "name": "syft:package:metadataType", "value": "java-archive" },
+        {
+          "name": "syft:package:foundBy",
+          "value": "java-archive-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "java"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "java-archive"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "java-archive"
+        },
         {
           "name": "syft:cpe23",
           "value": "cpe:2.3:a:apache:commons_io:2.16.1:*:*:*:*:*:*:*"
@@ -55,149 +77,34 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/build/distributions/groovy-sbom.zip"
+          "value": "/distributions/groovy-sbom-1.0.0.zip"
         },
-        { "name": "syft:metadata:-:artifactID", "value": "commons-io" },
-        { "name": "syft:metadata:-:groupID", "value": "commons-io" },
+        {
+          "name": "syft:metadata:-:artifactID",
+          "value": "commons-io"
+        },
+        {
+          "name": "syft:metadata:-:groupID",
+          "value": "commons-io"
+        },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/build/distributions/groovy-sbom.zip:groovy-sbom/lib/commons-io-2.16.1.jar"
+          "value": "/distributions/groovy-sbom-1.0.0.zip:groovy-sbom-1.0.0/lib/commons-io-2.16.1.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.gradle.wrapper.GradleWrapperMain/gradle-wrapper?package-id=3037d78a44627329",
-      "type": "library",
-      "name": "gradle-wrapper",
-      "version": "UNKNOWN",
-      "licenses": [{ "license": { "id": "Apache-2.0" } }],
-      "cpe": "cpe:2.3:a:org.gradle.wrapper.GradleWrapperMain:GradleWrapperMain:*:*:*:*:*:*:*:*",
-      "purl": "pkg:maven/org.gradle.wrapper.GradleWrapperMain/gradle-wrapper",
-      "externalReferences": [
-        {
-          "url": "",
-          "hashes": [
-            {
-              "alg": "SHA-1",
-              "content": "acb0e15fdf618e7342f7fcf9306356c8e18b62ce"
-            }
-          ],
-          "type": "build-meta"
-        }
-      ],
-      "properties": [
-        { "name": "syft:package:foundBy", "value": "java-archive-cataloger" },
-        { "name": "syft:package:language", "value": "java" },
-        { "name": "syft:package:type", "value": "java-archive" },
-        { "name": "syft:package:metadataType", "value": "java-archive" },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:org.gradle.wrapper.GradleWrapperMain:gradle-wrapper:*:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:org.gradle.wrapper.GradleWrapperMain:gradle_wrapper:*:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:org.gradle.wrapper.GradleWrapperMain:wrapper:*:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:GradleWrapperMain:GradleWrapperMain:*:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:GradleWrapperMain:gradle-wrapper:*:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:GradleWrapperMain:gradle_wrapper:*:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:gradle-wrapper:GradleWrapperMain:*:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:gradle_wrapper:GradleWrapperMain:*:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:gradle-wrapper:gradle-wrapper:*:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:gradle-wrapper:gradle_wrapper:*:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:gradle_wrapper:gradle-wrapper:*:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:gradle_wrapper:gradle_wrapper:*:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:GradleWrapperMain:wrapper:*:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:wrapper:GradleWrapperMain:*:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:gradle:GradleWrapperMain:*:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:gradle-wrapper:wrapper:*:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:gradle_wrapper:wrapper:*:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:wrapper:gradle-wrapper:*:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:wrapper:gradle_wrapper:*:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:gradle:gradle-wrapper:*:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:gradle:gradle_wrapper:*:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:wrapper:wrapper:*:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:gradle:wrapper:*:*:*:*:*:*:*:*"
-        },
-        {
-          "name": "syft:location:0:path",
-          "value": "/gradle/wrapper/gradle-wrapper.jar"
-        },
-        {
-          "name": "syft:metadata:virtualPath",
-          "value": "/gradle/wrapper/gradle-wrapper.jar"
-        }
-      ]
-    },
-    {
-      "bom-ref": "pkg:maven/org.codehaus.groovy/groovy@4.0.24?package-id=6f7a2f4017f99a97",
+      "bom-ref": "pkg:maven/org.codehaus.groovy/groovy@4.0.24?package-id=0af331e1bd4ee16d",
       "type": "library",
       "name": "groovy",
       "version": "4.0.24",
-      "licenses": [{ "license": { "id": "Apache-2.0" } }],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
       "cpe": "cpe:2.3:a:apache-software-foundation:groovy:4.0.24:*:*:*:*:*:*:*",
       "purl": "pkg:maven/org.codehaus.groovy/groovy@4.0.24",
       "externalReferences": [
@@ -213,10 +120,22 @@
         }
       ],
       "properties": [
-        { "name": "syft:package:foundBy", "value": "java-archive-cataloger" },
-        { "name": "syft:package:language", "value": "java" },
-        { "name": "syft:package:type", "value": "java-archive" },
-        { "name": "syft:package:metadataType", "value": "java-archive" },
+        {
+          "name": "syft:package:foundBy",
+          "value": "java-archive-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "java"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "java-archive"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "java-archive"
+        },
         {
           "name": "syft:cpe23",
           "value": "cpe:2.3:a:apache_software_foundation:groovy:4.0.24:*:*:*:*:*:*:*"
@@ -235,16 +154,16 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/build/distributions/groovy-sbom.zip"
+          "value": "/distributions/groovy-sbom-1.0.0.zip"
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/build/distributions/groovy-sbom.zip:groovy-sbom/lib/groovy-4.0.24.jar"
+          "value": "/distributions/groovy-sbom-1.0.0.zip:groovy-sbom-1.0.0/lib/groovy-4.0.24.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.codehaus.groovy/groovy-json@4.0.24?package-id=fadedd57589dbfed",
+      "bom-ref": "pkg:maven/org.codehaus.groovy/groovy-json@4.0.24?package-id=f30bdde884aa02d1",
       "type": "library",
       "name": "groovy-json",
       "version": "4.0.24",
@@ -263,10 +182,22 @@
         }
       ],
       "properties": [
-        { "name": "syft:package:foundBy", "value": "java-archive-cataloger" },
-        { "name": "syft:package:language", "value": "java" },
-        { "name": "syft:package:type", "value": "java-archive" },
-        { "name": "syft:package:metadataType", "value": "java-archive" },
+        {
+          "name": "syft:package:foundBy",
+          "value": "java-archive-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "java"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "java-archive"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "java-archive"
+        },
         {
           "name": "syft:cpe23",
           "value": "cpe:2.3:a:apache-software-foundation:groovy_json:4.0.24:*:*:*:*:*:*:*"
@@ -349,21 +280,21 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/build/distributions/groovy-sbom.zip"
+          "value": "/distributions/groovy-sbom-1.0.0.zip"
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/build/distributions/groovy-sbom.zip:groovy-sbom/lib/groovy-json-4.0.24.jar"
+          "value": "/distributions/groovy-sbom-1.0.0.zip:groovy-sbom-1.0.0/lib/groovy-json-4.0.24.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/groovy-sbom/groovy-sbom?package-id=1c25023d04c051f6",
+      "bom-ref": "pkg:maven/groovy-sbom/groovy-sbom@1.0.0?package-id=e51e7a38326f1db9",
       "type": "library",
       "name": "groovy-sbom",
-      "version": "UNKNOWN",
-      "cpe": "cpe:2.3:a:groovy-sbom:groovy-sbom:*:*:*:*:*:*:*:*",
-      "purl": "pkg:maven/groovy-sbom/groovy-sbom",
+      "version": "1.0.0",
+      "cpe": "cpe:2.3:a:groovy-sbom:groovy-sbom:1.0.0:*:*:*:*:*:*:*",
+      "purl": "pkg:maven/groovy-sbom/groovy-sbom@1.0.0",
       "externalReferences": [
         {
           "url": "",
@@ -377,47 +308,59 @@
         }
       ],
       "properties": [
-        { "name": "syft:package:foundBy", "value": "java-archive-cataloger" },
-        { "name": "syft:package:language", "value": "java" },
-        { "name": "syft:package:type", "value": "java-archive" },
-        { "name": "syft:package:metadataType", "value": "java-archive" },
         {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:groovy-sbom:groovy_sbom:*:*:*:*:*:*:*:*"
+          "name": "syft:package:foundBy",
+          "value": "java-archive-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "java"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "java-archive"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "java-archive"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:groovy_sbom:groovy-sbom:*:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:groovy-sbom:groovy_sbom:1.0.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:groovy_sbom:groovy_sbom:*:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:groovy_sbom:groovy-sbom:1.0.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:groovy:groovy-sbom:*:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:groovy_sbom:groovy_sbom:1.0.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:groovy:groovy_sbom:*:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:groovy:groovy-sbom:1.0.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:groovy:groovy_sbom:1.0.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
-          "value": "/build/distributions/groovy-sbom.zip"
+          "value": "/distributions/groovy-sbom-1.0.0.zip"
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/build/distributions/groovy-sbom.zip:groovy-sbom/lib/groovy-sbom.jar"
+          "value": "/distributions/groovy-sbom-1.0.0.zip:groovy-sbom-1.0.0/lib/groovy-sbom-1.0.0.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/groovy-sbom/groovy-sbom?package-id=4e78f7a422222161",
+      "bom-ref": "pkg:maven/groovy-sbom/groovy-sbom@1.0.0?package-id=d9dfba9d627a4d4b",
       "type": "library",
       "name": "groovy-sbom",
-      "version": "UNKNOWN",
-      "cpe": "cpe:2.3:a:groovy-sbom:groovy-sbom:*:*:*:*:*:*:*:*",
-      "purl": "pkg:maven/groovy-sbom/groovy-sbom",
+      "version": "1.0.0",
+      "cpe": "cpe:2.3:a:groovy-sbom:groovy-sbom:1.0.0:*:*:*:*:*:*:*",
+      "purl": "pkg:maven/groovy-sbom/groovy-sbom@1.0.0",
       "externalReferences": [
         {
           "url": "",
@@ -431,42 +374,186 @@
         }
       ],
       "properties": [
-        { "name": "syft:package:foundBy", "value": "java-archive-cataloger" },
-        { "name": "syft:package:language", "value": "java" },
-        { "name": "syft:package:type", "value": "java-archive" },
-        { "name": "syft:package:metadataType", "value": "java-archive" },
         {
-          "name": "syft:cpe23",
-          "value": "cpe:2.3:a:groovy-sbom:groovy_sbom:*:*:*:*:*:*:*:*"
+          "name": "syft:package:foundBy",
+          "value": "java-archive-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "java"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "java-archive"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "java-archive"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:groovy_sbom:groovy-sbom:*:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:groovy-sbom:groovy_sbom:1.0.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:groovy_sbom:groovy_sbom:*:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:groovy_sbom:groovy-sbom:1.0.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:groovy:groovy-sbom:*:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:groovy_sbom:groovy_sbom:1.0.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:groovy:groovy_sbom:*:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:groovy:groovy-sbom:1.0.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:groovy:groovy_sbom:1.0.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
-          "value": "/build/libs/groovy-sbom.jar"
+          "value": "/libs/groovy-sbom-1.0.0.jar"
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/build/libs/groovy-sbom.jar"
+          "value": "/libs/groovy-sbom-1.0.0.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.apache.logging.log4j/log4j-api@2.23.1?package-id=e8127472d341f529",
+      "bom-ref": "pkg:maven/groovy-sbom/groovy-sbom@1.0.0-javadoc?package-id=8b475eac691718a8",
+      "type": "library",
+      "name": "groovy-sbom",
+      "version": "1.0.0-javadoc",
+      "cpe": "cpe:2.3:a:groovy-sbom:groovy-sbom:1.0.0-javadoc:*:*:*:*:*:*:*",
+      "purl": "pkg:maven/groovy-sbom/groovy-sbom@1.0.0-javadoc",
+      "externalReferences": [
+        {
+          "url": "",
+          "hashes": [
+            {
+              "alg": "SHA-1",
+              "content": "2ad14aed781c4a73ed4dbb421966d408a0a06686"
+            }
+          ],
+          "type": "build-meta"
+        }
+      ],
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "java-archive-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "java"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "java-archive"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "java-archive"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:groovy-sbom:groovy_sbom:1.0.0-javadoc:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:groovy_sbom:groovy-sbom:1.0.0-javadoc:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:groovy_sbom:groovy_sbom:1.0.0-javadoc:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:groovy:groovy-sbom:1.0.0-javadoc:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:groovy:groovy_sbom:1.0.0-javadoc:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/libs/groovy-sbom-1.0.0-javadoc.jar"
+        },
+        {
+          "name": "syft:metadata:virtualPath",
+          "value": "/libs/groovy-sbom-1.0.0-javadoc.jar"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/groovy-sbom/groovy-sbom@1.0.0-sources?package-id=69f0c942728f725c",
+      "type": "library",
+      "name": "groovy-sbom",
+      "version": "1.0.0-sources",
+      "cpe": "cpe:2.3:a:groovy-sbom:groovy-sbom:1.0.0-sources:*:*:*:*:*:*:*",
+      "purl": "pkg:maven/groovy-sbom/groovy-sbom@1.0.0-sources",
+      "externalReferences": [
+        {
+          "url": "",
+          "hashes": [
+            {
+              "alg": "SHA-1",
+              "content": "e7ba86aee27dcc67683acc2866af6b7a44d488d4"
+            }
+          ],
+          "type": "build-meta"
+        }
+      ],
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "java-archive-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "java"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "java-archive"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "java-archive"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:groovy-sbom:groovy_sbom:1.0.0-sources:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:groovy_sbom:groovy-sbom:1.0.0-sources:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:groovy_sbom:groovy_sbom:1.0.0-sources:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:groovy:groovy-sbom:1.0.0-sources:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:groovy:groovy_sbom:1.0.0-sources:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/libs/groovy-sbom-1.0.0-sources.jar"
+        },
+        {
+          "name": "syft:metadata:virtualPath",
+          "value": "/libs/groovy-sbom-1.0.0-sources.jar"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.apache.logging.log4j/log4j-api@2.23.1?package-id=98d6be3ec4a2c137",
       "type": "library",
       "group": "org.apache.logging.log4j",
       "name": "log4j-api",
@@ -493,10 +580,22 @@
         }
       ],
       "properties": [
-        { "name": "syft:package:foundBy", "value": "java-archive-cataloger" },
-        { "name": "syft:package:language", "value": "java" },
-        { "name": "syft:package:type", "value": "java-archive" },
-        { "name": "syft:package:metadataType", "value": "java-archive" },
+        {
+          "name": "syft:package:foundBy",
+          "value": "java-archive-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "java"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "java-archive"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "java-archive"
+        },
         {
           "name": "syft:cpe23",
           "value": "cpe:2.3:a:apache:log4j_api:2.23.1:*:*:*:*:*:*:*"
@@ -511,21 +610,24 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/build/distributions/groovy-sbom.zip"
+          "value": "/distributions/groovy-sbom-1.0.0.zip"
         },
-        { "name": "syft:metadata:-:artifactID", "value": "log4j-api" },
+        {
+          "name": "syft:metadata:-:artifactID",
+          "value": "log4j-api"
+        },
         {
           "name": "syft:metadata:-:groupID",
           "value": "org.apache.logging.log4j"
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/build/distributions/groovy-sbom.zip:groovy-sbom/lib/log4j-api-2.23.1.jar"
+          "value": "/distributions/groovy-sbom-1.0.0.zip:groovy-sbom-1.0.0/lib/log4j-api-2.23.1.jar"
         }
       ]
     },
     {
-      "bom-ref": "pkg:maven/org.apache.logging.log4j/log4j-core@2.23.1?package-id=381bdabe45133246",
+      "bom-ref": "pkg:maven/org.apache.logging.log4j/log4j-core@2.23.1?package-id=cb3f70d94770f09b",
       "type": "library",
       "group": "org.apache.logging.log4j",
       "name": "log4j-core",
@@ -552,10 +654,22 @@
         }
       ],
       "properties": [
-        { "name": "syft:package:foundBy", "value": "java-archive-cataloger" },
-        { "name": "syft:package:language", "value": "java" },
-        { "name": "syft:package:type", "value": "java-archive" },
-        { "name": "syft:package:metadataType", "value": "java-archive" },
+        {
+          "name": "syft:package:foundBy",
+          "value": "java-archive-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "java"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "java-archive"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "java-archive"
+        },
         {
           "name": "syft:cpe23",
           "value": "cpe:2.3:a:apache:log4j_core:2.23.1:*:*:*:*:*:*:*"
@@ -570,38 +684,71 @@
         },
         {
           "name": "syft:location:0:path",
-          "value": "/build/distributions/groovy-sbom.zip"
+          "value": "/distributions/groovy-sbom-1.0.0.zip"
         },
-        { "name": "syft:metadata:-:artifactID", "value": "log4j-core" },
+        {
+          "name": "syft:metadata:-:artifactID",
+          "value": "log4j-core"
+        },
         {
           "name": "syft:metadata:-:groupID",
           "value": "org.apache.logging.log4j"
         },
         {
           "name": "syft:metadata:virtualPath",
-          "value": "/build/distributions/groovy-sbom.zip:groovy-sbom/lib/log4j-core-2.23.1.jar"
+          "value": "/distributions/groovy-sbom-1.0.0.zip:groovy-sbom-1.0.0/lib/log4j-core-2.23.1.jar"
         }
       ]
     },
     {
-      "bom-ref": "f1d61f634693e07e",
+      "bom-ref": "5e02d80b8e47ec32",
       "type": "file",
-      "name": "/home/minhtran/workspace/learn-projects/groovy-sbom/build/distributions/groovy-sbom.zip",
+      "name": "/home/flashback054/projects/groovy-sbom-generator/src/build/distributions/groovy-sbom-1.0.0.zip",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "3df20c9f648b000f75e6a19cc73ceb9640a1c938"
+          "content": "37d413f2db0783e1687a5bc896f47558cc786428"
         },
         {
           "alg": "SHA-256",
-          "content": "9637a145e6fc245c2aa37470c9146c8c264848d2a8cdddbbd1cd47f855dd5799"
+          "content": "2995e7f7c29d40ba5d0884a5d776223692fc36be4c7671c7b95d7f1d8d6b8449"
         }
       ]
     },
     {
-      "bom-ref": "e878651c3c1d7831",
+      "bom-ref": "1c42500f49b328b2",
       "type": "file",
-      "name": "/home/minhtran/workspace/learn-projects/groovy-sbom/build/libs/groovy-sbom.jar",
+      "name": "/home/flashback054/projects/groovy-sbom-generator/src/build/libs/groovy-sbom-1.0.0-javadoc.jar",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "2ad14aed781c4a73ed4dbb421966d408a0a06686"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "c6deada2fac53b8ea6523dbda77597b128006674616f140f04df23264c6d1aa3"
+        }
+      ]
+    },
+    {
+      "bom-ref": "1dd1ee0434c1281f",
+      "type": "file",
+      "name": "/home/flashback054/projects/groovy-sbom-generator/src/build/libs/groovy-sbom-1.0.0-sources.jar",
+      "hashes": [
+        {
+          "alg": "SHA-1",
+          "content": "e7ba86aee27dcc67683acc2866af6b7a44d488d4"
+        },
+        {
+          "alg": "SHA-256",
+          "content": "d69b5635cb286438a8373f2e29bbe2a71c67d9456bbf3d3fc32185c061783df2"
+        }
+      ]
+    },
+    {
+      "bom-ref": "5ec94b288749217f",
+      "type": "file",
+      "name": "/home/flashback054/projects/groovy-sbom-generator/src/build/libs/groovy-sbom-1.0.0.jar",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -610,21 +757,6 @@
         {
           "alg": "SHA-256",
           "content": "17e4c6db91a702dc7bd810e313ae791624ed8cb3d070c436207a046c42e7d3a8"
-        }
-      ]
-    },
-    {
-      "bom-ref": "803860b7b0aaa5b6",
-      "type": "file",
-      "name": "/home/minhtran/workspace/learn-projects/groovy-sbom/gradle/wrapper/gradle-wrapper.jar",
-      "hashes": [
-        {
-          "alg": "SHA-1",
-          "content": "acb0e15fdf618e7342f7fcf9306356c8e18b62ce"
-        },
-        {
-          "alg": "SHA-256",
-          "content": "b3a875ddc1f044746e1b1a55f645584505f4a10438c1afea9f15e92a7c42ec13"
         }
       ]
     }

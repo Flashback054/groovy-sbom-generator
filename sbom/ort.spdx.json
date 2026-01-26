@@ -2,28 +2,29 @@
   "SPDXID": "SPDXRef-DOCUMENT",
   "spdxVersion": "SPDX-2.2",
   "creationInfo": {
-    "created": "2026-01-22T09:30:46Z",
+    "created": "2026-01-26T00:26:55Z",
     "creators": [
-      "Tool: ort-76.0.0"
+      "Tool: ort-77.0.0"
     ],
     "licenseListVersion": "3.27"
   },
   "name": "Unnamed document",
   "dataLicense": "CC0-1.0",
-  "documentNamespace": "spdx://e912e95a-07b0-423e-bdac-10f90fe05a38",
+  "documentNamespace": "spdx://98c976ab-ff81-468e-b26b-af7777f4ce0a",
   "documentDescribes": [
-    "SPDXRef-Project-Gradle-groovy-sbom"
+    "SPDXRef-Project-Gradle-com.example-groovy-sbom-1.0.0"
   ],
   "packages": [
     {
-      "SPDXID": "SPDXRef-Project-Gradle-groovy-sbom",
+      "SPDXID": "SPDXRef-Project-Gradle-com.example-groovy-sbom-1.0.0",
       "copyrightText": "NONE",
       "downloadLocation": "NONE",
       "filesAnalyzed": false,
       "homepage": "NONE",
       "licenseConcluded": "NOASSERTION",
       "licenseDeclared": "NONE",
-      "name": "groovy-sbom"
+      "name": "groovy-sbom",
+      "versionInfo": "1.0.0"
     },
     {
       "SPDXID": "SPDXRef-Package-Maven-commons-io-commons-io-2.16.1",
@@ -1008,32 +1009,32 @@
       "relatedSpdxElement": "SPDXRef-Package-Maven-org.spockframework-spock-core-2.3-groovy-4.0-vcs"
     },
     {
-      "spdxElementId": "SPDXRef-Project-Gradle-groovy-sbom",
+      "spdxElementId": "SPDXRef-Project-Gradle-com.example-groovy-sbom-1.0.0",
       "relationshipType": "DEPENDS_ON",
       "relatedSpdxElement": "SPDXRef-Package-Maven-commons-io-commons-io-2.16.1"
     },
     {
-      "spdxElementId": "SPDXRef-Project-Gradle-groovy-sbom",
+      "spdxElementId": "SPDXRef-Project-Gradle-com.example-groovy-sbom-1.0.0",
       "relationshipType": "DEPENDS_ON",
       "relatedSpdxElement": "SPDXRef-Package-Maven-org.apache.groovy-groovy-4.0.24"
     },
     {
-      "spdxElementId": "SPDXRef-Project-Gradle-groovy-sbom",
+      "spdxElementId": "SPDXRef-Project-Gradle-com.example-groovy-sbom-1.0.0",
       "relationshipType": "DEPENDS_ON",
       "relatedSpdxElement": "SPDXRef-Package-Maven-org.apache.groovy-groovy-json-4.0.24"
     },
     {
-      "spdxElementId": "SPDXRef-Project-Gradle-groovy-sbom",
+      "spdxElementId": "SPDXRef-Project-Gradle-com.example-groovy-sbom-1.0.0",
       "relationshipType": "DEPENDS_ON",
       "relatedSpdxElement": "SPDXRef-Package-Maven-org.apache.logging.log4j-log4j-api-2.23.1"
     },
     {
-      "spdxElementId": "SPDXRef-Project-Gradle-groovy-sbom",
+      "spdxElementId": "SPDXRef-Project-Gradle-com.example-groovy-sbom-1.0.0",
       "relationshipType": "DEPENDS_ON",
       "relatedSpdxElement": "SPDXRef-Package-Maven-org.apache.logging.log4j-log4j-core-2.23.1"
     },
     {
-      "spdxElementId": "SPDXRef-Project-Gradle-groovy-sbom",
+      "spdxElementId": "SPDXRef-Project-Gradle-com.example-groovy-sbom-1.0.0",
       "relationshipType": "DEPENDS_ON",
       "relatedSpdxElement": "SPDXRef-Package-Maven-org.spockframework-spock-core-2.3-groovy-4.0"
     }
