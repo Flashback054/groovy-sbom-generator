@@ -1,24 +1,24 @@
 {
   "bomFormat" : "CycloneDX",
   "specVersion" : "1.6",
-  "serialNumber" : "urn:uuid:455a007a-de85-430b-bc9b-52a195383d29",
+  "serialNumber" : "urn:uuid:19a767b1-fa4b-481a-bbb4-730746f90432",
   "version" : 1,
   "metadata" : {
-    "timestamp" : "2026-01-22T09:30:46Z",
+    "timestamp" : "2026-01-26T00:26:55Z",
     "tools" : {
       "components" : [
         {
           "type" : "application",
           "name" : "OSS Review Toolkit",
-          "version" : "76.0.0"
+          "version" : "77.0.0"
         }
       ]
     },
     "component" : {
       "type" : "file",
-      "bom-ref" : "https://github.com/Flashback054/groovy-sbom-generator.git@bce1f0a92b6ab7c69df1885431ec246c74e2c6d1",
+      "bom-ref" : "https://github.com/Flashback054/groovy-sbom-generator.git@83dcf15a187dbc1c0f62f0fc52b28466fbe45d9a",
       "name" : "https://github.com/Flashback054/groovy-sbom-generator.git",
-      "version" : "bce1f0a92b6ab7c69df1885431ec246c74e2c6d1"
+      "version" : "83dcf15a187dbc1c0f62f0fc52b28466fbe45d9a"
     },
     "licenses" : [
       {
@@ -1521,7 +1521,7 @@
   ],
   "dependencies" : [
     {
-      "ref" : "https://github.com/Flashback054/groovy-sbom-generator.git@bce1f0a92b6ab7c69df1885431ec246c74e2c6d1",
+      "ref" : "https://github.com/Flashback054/groovy-sbom-generator.git@83dcf15a187dbc1c0f62f0fc52b28466fbe45d9a",
       "dependsOn" : [
         "Maven:commons-io:commons-io:2.16.1",
         "Maven:org.apache.groovy:groovy-json:4.0.24",

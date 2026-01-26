@@ -35,3 +35,30 @@ Licenses decided what we can do with package/software (modify, redistribute, use
 # 6. What is a Package URL (purl) and why is it used?
 
 purl was born as a standardized unique id for packages. Before that, packages are referenced in different ways, creating more confusion. By having purl, when a CVE is discovered, we can know which packages are actually affected.
+
+## 7. Final judgement and decision
+
+Based on the SBOM results and analysis above, this review does not fully pass.
+
+The SBOMs correctly captured the dependency inventory and basic metadata, but they are not ready for real audit or governance usage yet.
+
+Main blocking issues:
+
+- The root project metadata was missing or incomplete in earlier outputs, so the main product identity was unclear.
+- Some license fields were not valid SPDX license expressions.
+- Filesystem-based SBOMs lack clear dependency relationships, so it’s hard to know which package depends on which.
+- Auto-generated identifiers (e.g. CPEs) were included without verification, which may introduce incorrect security data.
+
+### Decision
+
+- ORT-generated SBOMs are the authoritative SBOM for this project, because they resolve dependencies from the build system and are reproducible.
+- Syft-generated SBOMs are supporting SBOMs, useful for validating built artifacts, but not sufficient as the primary SBOM.
+
+### Next steps / improvements
+
+- Define root project metadata before SBOM generation.
+- Normalize and verify license information.
+- Clearly define SBOM scope (source, build, runtime) before choosing tools.
+- Avoid including unverified CPE data.
+
+After fixing these points, the SBOMs can be used for auditing and security analysis.
