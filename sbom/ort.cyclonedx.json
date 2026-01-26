@@ -1,24 +1,26 @@
 {
   "bomFormat" : "CycloneDX",
   "specVersion" : "1.6",
-  "serialNumber" : "urn:uuid:19a767b1-fa4b-481a-bbb4-730746f90432",
+  "serialNumber" : "urn:uuid:8ac09438-f44c-4e6e-89ec-1e6c3f8c668c",
   "version" : 1,
   "metadata" : {
-    "timestamp" : "2026-01-26T00:26:55Z",
+    "timestamp" : "2026-01-26T04:11:07Z",
     "tools" : {
       "components" : [
         {
           "type" : "application",
           "name" : "OSS Review Toolkit",
-          "version" : "77.0.0"
+          "version" : "76.0.0"
         }
       ]
     },
     "component" : {
-      "type" : "file",
-      "bom-ref" : "https://github.com/Flashback054/groovy-sbom-generator.git@83dcf15a187dbc1c0f62f0fc52b28466fbe45d9a",
-      "name" : "https://github.com/Flashback054/groovy-sbom-generator.git",
-      "version" : "83dcf15a187dbc1c0f62f0fc52b28466fbe45d9a"
+      "type" : "application",
+      "bom-ref" : "Gradle:com.example:groovy-sbom:1.0.0",
+      "group" : "com.example",
+      "name" : "groovy-sbom",
+      "version" : "1.0.0",
+      "description" : ""
     },
     "licenses" : [
       {
@@ -1516,12 +1518,21 @@
     {
       "type" : "vcs",
       "url" : "https://github.com/Flashback054/groovy-sbom-generator.git",
-      "comment" : "URL to the Git repository of the projects"
+      "comment" : "URL to the project's Git repository"
+    },
+    {
+      "type" : "build-system",
+      "url" : "Gradle"
+    },
+    {
+      "type" : "other",
+      "url" : "pkg:generic/com.example/groovy-sbom@1.0.0",
+      "comment" : "Package-URL of the project"
     }
   ],
   "dependencies" : [
     {
-      "ref" : "https://github.com/Flashback054/groovy-sbom-generator.git@83dcf15a187dbc1c0f62f0fc52b28466fbe45d9a",
+      "ref" : "Gradle:com.example:groovy-sbom:1.0.0",
       "dependsOn" : [
         "Maven:commons-io:commons-io:2.16.1",
         "Maven:org.apache.groovy:groovy-json:4.0.24",
