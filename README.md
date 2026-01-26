@@ -52,7 +52,7 @@ This step resolves the dependency graph using Gradle and produces an `analyzer-r
 ort report -i ort-out/analyzer/analyzer-result.yml -o ort-out/reports -f CycloneDx,SpdxDocument
 
 # convert bom.spdx.yaml from yaml format to json format:
-yq -o json ort-out/reports/bom.spdx.yaml > ort-out/reports/ort.spdx.json
+yq -o json ort-out/reports/bom.spdx.yml > ort-out/reports/ort.spdx.json
 ```
 
 

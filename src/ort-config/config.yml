@@ -1,0 +1,16 @@
+ort:
+  reporter:
+    reporters:
+      CycloneDX:
+        options:
+          schemaVersion: "1.6"
+          dataLicense: "CC0-1.0"
+          singleBom: false
+          outputFileFormats: "JSON"
+
+      SpdxDocument:
+        options:
+          spdxVersion: "SPDX-2.2"
+          documentName: "groovy-sbom"
+          outputFileFormats: "JSON"
+          fileInformationEnabled: true

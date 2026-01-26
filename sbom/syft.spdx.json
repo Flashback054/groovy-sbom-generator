@@ -3,14 +3,11 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "build",
-  "documentNamespace": "https://anchore.com/syft/dir/build-0045580a-3507-48cf-aff6-47760d8a467d",
+  "documentNamespace": "https://anchore.com/syft/dir/build-fe9b6b1e-d093-4b52-950e-3701aec58dca",
   "creationInfo": {
     "licenseListVersion": "3.27",
-    "creators": [
-      "Organization: Anchore, Inc",
-      "Tool: syft-1.40.1"
-    ],
-    "created": "2026-01-26T00:38:41Z"
+    "creators": ["Organization: Anchore, Inc", "Tool: syft-1.40.1"],
+    "created": "2026-01-26T07:08:15Z"
   },
   "packages": [
     {
@@ -564,10 +561,7 @@
     {
       "fileName": "distributions/groovy-sbom-1.0.0.zip",
       "SPDXID": "SPDXRef-File-distributions-groovy-sbom-1.0.0.zip-5e02d80b8e47ec32",
-      "fileTypes": [
-        "APPLICATION",
-        "ARCHIVE"
-      ],
+      "fileTypes": ["APPLICATION", "ARCHIVE"],
       "checksums": [
         {
           "algorithm": "SHA1",
@@ -579,18 +573,13 @@
         }
       ],
       "licenseConcluded": "NOASSERTION",
-      "licenseInfoInFiles": [
-        "NOASSERTION"
-      ],
+      "licenseInfoInFiles": ["NOASSERTION"],
       "copyrightText": "NOASSERTION"
     },
     {
       "fileName": "libs/groovy-sbom-1.0.0-javadoc.jar",
       "SPDXID": "SPDXRef-File-libs-groovy-sbom-1.0.0-javadoc.jar-1c42500f49b328b2",
-      "fileTypes": [
-        "APPLICATION",
-        "ARCHIVE"
-      ],
+      "fileTypes": ["APPLICATION", "ARCHIVE"],
       "checksums": [
         {
           "algorithm": "SHA1",
@@ -602,18 +591,13 @@
         }
       ],
       "licenseConcluded": "NOASSERTION",
-      "licenseInfoInFiles": [
-        "NOASSERTION"
-      ],
+      "licenseInfoInFiles": ["NOASSERTION"],
       "copyrightText": "NOASSERTION"
     },
     {
       "fileName": "libs/groovy-sbom-1.0.0-sources.jar",
       "SPDXID": "SPDXRef-File-libs-groovy-sbom-1.0.0-sources.jar-1dd1ee0434c1281f",
-      "fileTypes": [
-        "APPLICATION",
-        "ARCHIVE"
-      ],
+      "fileTypes": ["APPLICATION", "ARCHIVE"],
       "checksums": [
         {
           "algorithm": "SHA1",
@@ -625,18 +609,13 @@
         }
       ],
       "licenseConcluded": "NOASSERTION",
-      "licenseInfoInFiles": [
-        "NOASSERTION"
-      ],
+      "licenseInfoInFiles": ["NOASSERTION"],
       "copyrightText": "NOASSERTION"
     },
     {
       "fileName": "libs/groovy-sbom-1.0.0.jar",
       "SPDXID": "SPDXRef-File-libs-groovy-sbom-1.0.0.jar-5ec94b288749217f",
-      "fileTypes": [
-        "APPLICATION",
-        "ARCHIVE"
-      ],
+      "fileTypes": ["APPLICATION", "ARCHIVE"],
       "checksums": [
         {
           "algorithm": "SHA1",
@@ -648,9 +627,7 @@
         }
       ],
       "licenseConcluded": "NOASSERTION",
-      "licenseInfoInFiles": [
-        "NOASSERTION"
-      ],
+      "licenseInfoInFiles": ["NOASSERTION"],
       "copyrightText": "NOASSERTION"
     }
   ],
